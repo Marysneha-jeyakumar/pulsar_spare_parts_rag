@@ -1,0 +1,18 @@
+[server]
+# The default file watcher inspects torch modules and raises errors; code reloads are not needed.
+fileWatcherType = "none"
+
+[browser]
+# No usage telemetry. Conversations are never written to disk by this application.
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#0B5CAD"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F5F9"
+textColor = "#1B2430"
+font = "sans serif"

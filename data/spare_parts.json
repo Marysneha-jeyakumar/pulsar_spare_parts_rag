@@ -1,0 +1,192 @@
+{
+  "source_document": "Pulsar-N-125 (00JZF7ZZ).pdf",
+  "source_document_page_count": 88,
+  "vehicle": {
+    "model": "Pulsar N-125",
+    "model_code": "00JZF7ZZ"
+  },
+  "catalogue_section": {
+    "section_number": 28,
+    "name": "Front Wheel Assembly - Disc Brake"
+  },
+  "extraction": {
+    "original_pdf_pages": [
+      49,
+      50
+    ],
+    "text_selectable": true,
+    "text_extraction_method": "PyMuPDF direct text extraction",
+    "ocr_required": false,
+    "records_verified_against_page_images": true,
+    "notes": [
+      "Part numbers are preserved as printed in part_number.",
+      "part_number_search is an uppercase search key to support case-insensitive lookup.",
+      "diagram_callout_number follows the catalogue illustration callout and matches serial_number.",
+      "source_pdf_page is the 1-based page number in the original 88-page PDF, not the extracted 2-page PDF."
+    ]
+  },
+  "record_count": 16,
+  "total_quantity": 18,
+  "items": [
+    {
+      "serial_number": 1,
+      "diagram_callout_number": 1,
+      "part_number": "JF131010",
+      "part_number_search": "JF131010",
+      "description": "TYRE 80/100-17",
+      "quantity": 1,
+      "source_pdf_page": 49,
+      "source_pdf_page_label": "Original PDF page 49"
+    },
+    {
+      "serial_number": 2,
+      "diagram_callout_number": 2,
+      "part_number": "DK151026",
+      "part_number_search": "DK151026",
+      "description": "VALVE TUBELESS TYRE",
+      "quantity": 1,
+      "source_pdf_page": 49,
+      "source_pdf_page_label": "Original PDF page 49"
+    },
+    {
+      "serial_number": 3,
+      "diagram_callout_number": 3,
+      "part_number": "56DH2Z9L",
+      "part_number_search": "56DH2Z9L",
+      "description": "WHEEL FRONT 1.85X17(JZ131064) MAT C BLK",
+      "quantity": 1,
+      "source_pdf_page": 49,
+      "source_pdf_page_label": "Original PDF page 49"
+    },
+    {
+      "serial_number": 4,
+      "diagram_callout_number": 4,
+      "part_number": "DJ151041",
+      "part_number_search": "DJ151041",
+      "description": "AXLE - FRONT",
+      "quantity": 1,
+      "source_pdf_page": 49,
+      "source_pdf_page_label": "Original PDF page 49"
+    },
+    {
+      "serial_number": 5,
+      "diagram_callout_number": 5,
+      "part_number": "DE151008",
+      "part_number_search": "DE151008",
+      "description": "SEAL - OIL",
+      "quantity": 1,
+      "source_pdf_page": 49,
+      "source_pdf_page_label": "Original PDF page 49"
+    },
+    {
+      "serial_number": 6,
+      "diagram_callout_number": 6,
+      "part_number": "DE151012",
+      "part_number_search": "DE151012",
+      "description": "PLATE - DRIVE FOR SPEEDOMETER GEAR",
+      "quantity": 1,
+      "source_pdf_page": 49,
+      "source_pdf_page_label": "Original PDF page 49"
+    },
+    {
+      "serial_number": 7,
+      "diagram_callout_number": 7,
+      "part_number": "KPBB6301",
+      "part_number_search": "KPBB6301",
+      "description": "BEARING-BALL-C3 CLEARANCE",
+      "quantity": 1,
+      "source_pdf_page": 49,
+      "source_pdf_page_label": "Original PDF page 49"
+    },
+    {
+      "serial_number": 8,
+      "diagram_callout_number": 8,
+      "part_number": "DE151006",
+      "part_number_search": "DE151006",
+      "description": "SPACER ASSEMBLY",
+      "quantity": 1,
+      "source_pdf_page": 49,
+      "source_pdf_page_label": "Original PDF page 49"
+    },
+    {
+      "serial_number": 9,
+      "diagram_callout_number": 9,
+      "part_number": "KEBB3515",
+      "part_number_search": "KEBB3515",
+      "description": "CIRCLIP INTERNAL",
+      "quantity": 1,
+      "source_pdf_page": 49,
+      "source_pdf_page_label": "Original PDF page 49"
+    },
+    {
+      "serial_number": 10,
+      "diagram_callout_number": 10,
+      "part_number": "30151033",
+      "part_number_search": "30151033",
+      "description": "SEAL - OIL",
+      "quantity": 1,
+      "source_pdf_page": 49,
+      "source_pdf_page_label": "Original PDF page 49"
+    },
+    {
+      "serial_number": 11,
+      "diagram_callout_number": 11,
+      "part_number": "JZ131949",
+      "part_number_search": "JZ131949",
+      "description": "DISC BRAKE DIA 240",
+      "quantity": 1,
+      "source_pdf_page": 49,
+      "source_pdf_page_label": "Original PDF page 49"
+    },
+    {
+      "serial_number": 12,
+      "diagram_callout_number": 12,
+      "part_number": "LAC00197",
+      "part_number_search": "LAC00197",
+      "description": "BOLT SOCKET STEP M10X1.5",
+      "quantity": 3,
+      "source_pdf_page": 49,
+      "source_pdf_page_label": "Original PDF page 49"
+    },
+    {
+      "serial_number": 13,
+      "diagram_callout_number": 13,
+      "part_number": "DS151058",
+      "part_number_search": "DS151058",
+      "description": "SPACER",
+      "quantity": 1,
+      "source_pdf_page": 50,
+      "source_pdf_page_label": "Original PDF page 50"
+    },
+    {
+      "serial_number": 14,
+      "diagram_callout_number": 14,
+      "part_number": "KDAA1222",
+      "part_number_search": "KDAA1222",
+      "description": "WASHER PLAIN SMALL",
+      "quantity": 1,
+      "source_pdf_page": 50,
+      "source_pdf_page_label": "Original PDF page 50"
+    },
+    {
+      "serial_number": 15,
+      "diagram_callout_number": 15,
+      "part_number": "59150003",
+      "part_number_search": "59150003",
+      "description": "NUT U - M12",
+      "quantity": 1,
+      "source_pdf_page": 50,
+      "source_pdf_page_label": "Original PDF page 50"
+    },
+    {
+      "serial_number": 16,
+      "diagram_callout_number": 16,
+      "part_number": "Dh201079",
+      "part_number_search": "DH201079",
+      "description": "SENSOR SPEED-ASSY",
+      "quantity": 1,
+      "source_pdf_page": 50,
+      "source_pdf_page_label": "Original PDF page 50"
+    }
+  ]
+}

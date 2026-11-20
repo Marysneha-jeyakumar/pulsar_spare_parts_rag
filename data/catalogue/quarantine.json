@@ -1,0 +1,128 @@
+[
+ {
+  "model_name": "Pulsar N-125",
+  "model_code": "00JZF7ZZ",
+  "assembly_number": 12,
+  "assembly_name": "Cover Clutch",
+  "serial_number": 8,
+  "part_number": "39099906",
+  "description": "ROD PUSH",
+  "quantity": 2,
+  "quantity_raw": "2",
+  "remark": "",
+  "page": 23,
+  "flags": [],
+  "row_id": "a12-p23-s8-39099906",
+  "reasons": [
+   "same_part_number_different_description"
+  ]
+ },
+ {
+  "model_name": "Pulsar N-125",
+  "model_code": "00JZF7ZZ",
+  "assembly_number": 13,
+  "assembly_name": "Cover Magneto",
+  "serial_number": 4,
+  "part_number": "JG131220",
+  "description": "SCREW PAN CROSS-M6X1XL12XPRECOAT",
+  "quantity": 4,
+  "quantity_raw": "4",
+  "remark": "",
+  "page": 24,
+  "flags": [],
+  "row_id": "a13-p24-s4-JG131220",
+  "reasons": [
+   "same_part_number_different_description"
+  ]
+ },
+ {
+  "model_name": "Pulsar N-125",
+  "model_code": "00JZF7ZZ",
+  "assembly_number": 13,
+  "assembly_name": "Cover Magneto",
+  "serial_number": 6,
+  "part_number": "39099906",
+  "description": "PIN - HOLLOW DOWEL",
+  "quantity": 2,
+  "quantity_raw": "2",
+  "remark": "",
+  "page": 24,
+  "flags": [],
+  "row_id": "a13-p24-s6-39099906",
+  "reasons": [
+   "same_part_number_different_description"
+  ]
+ },
+ {
+  "model_name": "Pulsar N-125",
+  "model_code": "00JZF7ZZ",
+  "assembly_number": 19,
+  "assembly_name": "Magneto, Spark Plug, H.T. Coil - ISG Version",
+  "serial_number": 3,
+  "part_number": "JG131220",
+  "description": "GROMMET H.T. CABLE",
+  "quantity": 2,
+  "quantity_raw": "2",
+  "remark": "",
+  "page": 33,
+  "flags": [],
+  "row_id": "a19-p33-s3-JG131220",
+  "reasons": [
+   "same_part_number_different_description"
+  ]
+ },
+ {
+  "model_name": "Pulsar N-125",
+  "model_code": "00JZF7ZZ",
+  "assembly_number": 25,
+  "assembly_name": "Fender Front / Hugger / Chain Cover",
+  "serial_number": 3,
+  "part_number": "KACG0830",
+  "description": "BOLT SOCKET M8X1.25",
+  "quantity": 1,
+  "quantity_raw": "1",
+  "remark": "",
+  "page": 44,
+  "flags": [],
+  "row_id": "a25-p44-s3-KACG0830",
+  "reasons": [
+   "same_part_number_different_description"
+  ]
+ },
+ {
+  "model_name": "Pulsar N-125",
+  "model_code": "00JZF7ZZ",
+  "assembly_number": 34,
+  "assembly_name": "Handle Bar Assly",
+  "serial_number": 19,
+  "part_number": "KACG0830",
+  "description": "BOLT SOCKET M8X1.25",
+  "quantity": 1,
+  "quantity_raw": "1",
+  "remark": "",
+  "page": 61,
+  "flags": [],
+  "row_id": "a34-p61-s19-KACG0830",
+  "reasons": [
+   "same_part_number_different_description"
+  ]
+ },
+ {
+  "model_name": "Pulsar N-125",
+  "model_code": "00JZF7ZZ",
+  "assembly_number": 35,
+  "assembly_name": "Front Fork",
+  "serial_number": 23,
+  "part_number": "KACG0830",
+  "description": "GROMMET",
+  "quantity": 2,
+  "quantity_raw": "2",
+  "remark": "",
+  "page": 63,
+  "flags": [],
+  "row_id": "a35-p63-s23-KACG0830",
+  "reasons": [
+   "same_part_number_different_description"
+  ]
+ }
+]

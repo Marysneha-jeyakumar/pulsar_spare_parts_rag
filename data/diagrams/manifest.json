@@ -1,0 +1,1254 @@
+{
+ "source_pdf": "Pulsar-N-125 (00JZF7ZZ).pdf",
+ "source_sha256": "7112f79476c4ad86fd961ae477ec69b9f32836bf65295fec0f1302e1dccb11c5",
+ "dpi": 200,
+ "callouts": "Callout numbers are part of the original raster picture; no verified coordinates exist. Only the Sr. No. from the parts table is shown, never a highlight.",
+ "diagrams": [
+  {
+   "assembly_number": 1,
+   "assembly_name": "Cover Cylinder Head & Cylinder Head",
+   "page": 6,
+   "file": "asm01_p06.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "ed75756cc8e0d33bf18db6116a7d6b685d7f76d122c9c60dbf23b363becb756b",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 2,
+   "assembly_name": "Intake Manifold & Throttle Body",
+   "page": 7,
+   "file": "asm02_p07.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "af21655c70b38af5412f6626f3c925ce2ab858b37049accc252c294644953759",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 3,
+   "assembly_name": "Valve",
+   "page": 8,
+   "file": "asm03_p08.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "2de2a1addc4c56507a14221d3353f17843b6a8b7d9c6a59053696e185d64f8ef",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 4,
+   "assembly_name": "Camshaft / Tensioner",
+   "page": 9,
+   "file": "asm04_p09.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "5e8da2616718bc2ca21fc5bb6fb56e52a8cbeb43704a515cde1098b42004390a",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 4,
+   "assembly_name": "Camshaft / Tensioner",
+   "page": 10,
+   "file": "asm04_p10.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "5e8da2616718bc2ca21fc5bb6fb56e52a8cbeb43704a515cde1098b42004390a",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 5,
+   "assembly_name": "Cylinder and Piston",
+   "page": 11,
+   "file": "asm05_p11.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "93b85a2c7a056443641145f9ff51d07495e69b9d7684e09648d4459e06a4a5fe",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 6,
+   "assembly_name": "Crankshaft",
+   "page": 12,
+   "file": "asm06_p12.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "caabb114ca7fdb516a6a0e3904463ffb54c09daad4cda9a85cc4ad1094dccc2a",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 6,
+   "assembly_name": "Crankshaft",
+   "page": 13,
+   "file": "asm06_p13.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "caabb114ca7fdb516a6a0e3904463ffb54c09daad4cda9a85cc4ad1094dccc2a",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 7,
+   "assembly_name": "Transmission Gears",
+   "page": 14,
+   "file": "asm07_p14.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "97aba7254c181bc989bff78aa97fef4d7afeb373ee527410be80483e85c9a18d",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 7,
+   "assembly_name": "Transmission Gears",
+   "page": 15,
+   "file": "asm07_p15.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "97aba7254c181bc989bff78aa97fef4d7afeb373ee527410be80483e85c9a18d",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 8,
+   "assembly_name": "Change Drum / Shift Fork",
+   "page": 16,
+   "file": "asm08_p16.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "b40e28e63f965bd8a2fdb4163032b6087774cc5c10017d5477b7b6b32c76b9f5",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 8,
+   "assembly_name": "Change Drum / Shift Fork",
+   "page": 17,
+   "file": "asm08_p17.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "b40e28e63f965bd8a2fdb4163032b6087774cc5c10017d5477b7b6b32c76b9f5",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 9,
+   "assembly_name": "Gear Change Mechanism",
+   "page": 18,
+   "file": "asm09_p18.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "793e0c149a32a930064c305b51b82d7c597b9cb911dd4e0378732cdd3411a2a3",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 9,
+   "assembly_name": "Gear Change Mechanism",
+   "page": 19,
+   "file": "asm09_p19.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "793e0c149a32a930064c305b51b82d7c597b9cb911dd4e0378732cdd3411a2a3",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 10,
+   "assembly_name": "Engine Assembly / Crankcase RH / Oil Pump",
+   "page": 20,
+   "file": "asm10_p20.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "980343b3d7bd81c907931656dc3fb9ba3592d0df71168f9c3839721ef5f15bca",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 11,
+   "assembly_name": "Crankcase LH",
+   "page": 21,
+   "file": "asm11_p21.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "4a0e36f02b3b8c63b99781faf79c948dbedc4885aa7fde3e391cd9f2b1fe8503",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 11,
+   "assembly_name": "Crankcase LH",
+   "page": 22,
+   "file": "asm11_p22.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "4a0e36f02b3b8c63b99781faf79c948dbedc4885aa7fde3e391cd9f2b1fe8503",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 12,
+   "assembly_name": "Cover Clutch",
+   "page": 23,
+   "file": "asm12_p23.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "5bf23757d5e3e97c926975271be5e89a12e62d5aeb44c0c34b98aa7bdf85a7ad",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 13,
+   "assembly_name": "Cover Magneto",
+   "page": 24,
+   "file": "asm13_p24.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "f770c879740207d45e82b55a4939f14fd896f825dadb9c3131ac7373d9738d6b",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 14,
+   "assembly_name": "Clutch Assembly",
+   "page": 25,
+   "file": "asm14_p25.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "9f011cbd01c4c3169d9550364e59ea07ca9e83029496f999da0a5750e312352d",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 14,
+   "assembly_name": "Clutch Assembly",
+   "page": 26,
+   "file": "asm14_p26.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "9f011cbd01c4c3169d9550364e59ea07ca9e83029496f999da0a5750e312352d",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 15,
+   "assembly_name": "Kick Starter Mechanism",
+   "page": 27,
+   "file": "asm15_p27.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "f9175980e058f82171d7d0e7abedae824111b92de4aacd2933544fd0ed37ac82",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 15,
+   "assembly_name": "Kick Starter Mechanism",
+   "page": 28,
+   "file": "asm15_p28.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "f9175980e058f82171d7d0e7abedae824111b92de4aacd2933544fd0ed37ac82",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 16,
+   "assembly_name": "Air Cleaner Complete",
+   "page": 29,
+   "file": "asm16_p29.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "3385a2a3557823bfbb602ff936ebb1b5c4c6fb7cdcbba29e3afc0748c1781ba7",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 17,
+   "assembly_name": "EVAP Mechanism",
+   "page": 30,
+   "file": "asm17_p30.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "8afdc101a938826964f10b65b3bfe3a3fa58906c76be18f274a0d4f03dc229b6",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 17,
+   "assembly_name": "EVAP Mechanism",
+   "page": 31,
+   "file": "asm17_p31.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "8afdc101a938826964f10b65b3bfe3a3fa58906c76be18f274a0d4f03dc229b6",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 18,
+   "assembly_name": "Silencer Assembly",
+   "page": 32,
+   "file": "asm18_p32.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "3dbb8a5bc26a056d842a50454a55dc419a82a4d5b932c4cb4b3c0ab7c701cd51",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 19,
+   "assembly_name": "Magneto, Spark Plug, H.T. Coil - ISG Version",
+   "page": 33,
+   "file": "asm19_p33.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "5d215ce2775d079d0c0866baef7997e842d11cb64f1d81041bffe7b0bcd3cd3c",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 19,
+   "assembly_name": "Magneto, Spark Plug, H.T. Coil - ISG Version",
+   "page": 34,
+   "file": "asm19_p34.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "5d215ce2775d079d0c0866baef7997e842d11cb64f1d81041bffe7b0bcd3cd3c",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 20,
+   "assembly_name": "Seat Assembly / Seat Lock",
+   "page": 35,
+   "file": "asm20_p35.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "8654682a075cde11a1dbd13c406d1e35b62db756ce2a9f08a2256628980d6a2d",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 21,
+   "assembly_name": "Engine Mountings",
+   "page": 36,
+   "file": "asm21_p36.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "ded8b1c4fb354305102160560a93d25aa6c01bdcbeff39a98885675d61e4daef",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 22,
+   "assembly_name": "Frame and Frame Fittings",
+   "page": 37,
+   "file": "asm22_p37.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "3772d9b42b7cc6c4b296889e3e73dcf0729704ee554dedbc6136b5b0fcfdfcf2",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 22,
+   "assembly_name": "Frame and Frame Fittings",
+   "page": 38,
+   "file": "asm22_p38.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "3772d9b42b7cc6c4b296889e3e73dcf0729704ee554dedbc6136b5b0fcfdfcf2",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 23,
+   "assembly_name": "Swing Arm / Rear Shock Absorber",
+   "page": 39,
+   "file": "asm23_p39.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "6376c7717ab8a217ee5ba2063fe31291c2ebb2ea0f1f432dc37367f538c97678",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 23,
+   "assembly_name": "Swing Arm / Rear Shock Absorber",
+   "page": 40,
+   "file": "asm23_p40.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "6376c7717ab8a217ee5ba2063fe31291c2ebb2ea0f1f432dc37367f538c97678",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 24,
+   "assembly_name": "Foot Rest / Step Holders",
+   "page": 41,
+   "file": "asm24_p41.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "2be374a2fb9b0dfefbdd7d33a661f659d27488e2bb1378f0319fa58af4617048",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 24,
+   "assembly_name": "Foot Rest / Step Holders",
+   "page": 42,
+   "file": "asm24_p42.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "2be374a2fb9b0dfefbdd7d33a661f659d27488e2bb1378f0319fa58af4617048",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 24,
+   "assembly_name": "Foot Rest / Step Holders",
+   "page": 43,
+   "file": "asm24_p43.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "2be374a2fb9b0dfefbdd7d33a661f659d27488e2bb1378f0319fa58af4617048",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 25,
+   "assembly_name": "Fender Front / Hugger / Chain Cover",
+   "page": 44,
+   "file": "asm25_p44.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "897b8ad117f712085b16976bfdc5e19d00f50879a8c17d98a8546b0b01e8dec3",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 25,
+   "assembly_name": "Fender Front / Hugger / Chain Cover",
+   "page": 45,
+   "file": "asm25_p45.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "897b8ad117f712085b16976bfdc5e19d00f50879a8c17d98a8546b0b01e8dec3",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 26,
+   "assembly_name": "Fender Rear & Number Plate Lamp",
+   "page": 46,
+   "file": "asm26_p46.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "f0ab970993cad041fd9cd63b68e00385af16871425c5717f62a04a1a758d010c",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 26,
+   "assembly_name": "Fender Rear & Number Plate Lamp",
+   "page": 47,
+   "file": "asm26_p47.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "f0ab970993cad041fd9cd63b68e00385af16871425c5717f62a04a1a758d010c",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 27,
+   "assembly_name": "Stand Assembly",
+   "page": 48,
+   "file": "asm27_p48.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "b0b5d6f66e6ce898003856deb96d527e0a43666dd4c2a671287865423b537d45",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 28,
+   "assembly_name": "Front Wheel Assembly - Disc Brake",
+   "page": 49,
+   "file": "asm28_p49.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "bf3e32f26850de4d01eaf14cf6af5e8a23f1f78285154543742800c47909b804",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 28,
+   "assembly_name": "Front Wheel Assembly - Disc Brake",
+   "page": 50,
+   "file": "asm28_p50.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "bf3e32f26850de4d01eaf14cf6af5e8a23f1f78285154543742800c47909b804",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 29,
+   "assembly_name": "Front Master Cylinder",
+   "page": 51,
+   "file": "asm29_p51.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "4ff6a51ee031c656ab40c3854df093746938003550dc1d8029db50d8573a9a8c",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 29,
+   "assembly_name": "Front Master Cylinder",
+   "page": 52,
+   "file": "asm29_p52.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "4ff6a51ee031c656ab40c3854df093746938003550dc1d8029db50d8573a9a8c",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 30,
+   "assembly_name": "Front Disc Caliper Assembly",
+   "page": 53,
+   "file": "asm30_p53.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "41f141746e3ee4848c5a8938abf7d046bc44078026799c62531e26f4e7e3b37d",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 31,
+   "assembly_name": "Rear Wheel Assembly",
+   "page": 54,
+   "file": "asm31_p54.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "7e8bba0ab8018dbe61d80c1a73cbd12a7227acc636b21f90d2ed8b7eb363973f",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 31,
+   "assembly_name": "Rear Wheel Assembly",
+   "page": 55,
+   "file": "asm31_p55.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "7e8bba0ab8018dbe61d80c1a73cbd12a7227acc636b21f90d2ed8b7eb363973f",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 32,
+   "assembly_name": "Rear Brake Panel Assembly",
+   "page": 56,
+   "file": "asm32_p56.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "2f7032ea6486fa757a52e3b7114bd978c9078afce21ceb7a21d72555dfa8b46c",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 32,
+   "assembly_name": "Rear Brake Panel Assembly",
+   "page": 57,
+   "file": "asm32_p57.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "2f7032ea6486fa757a52e3b7114bd978c9078afce21ceb7a21d72555dfa8b46c",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 33,
+   "assembly_name": "Rear Brake Pedal",
+   "page": 58,
+   "file": "asm33_p58.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "472a4ad4912a1772e08747492e875a910c2fb96621446c1c22c9530af9a4ebb7",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 33,
+   "assembly_name": "Rear Brake Pedal",
+   "page": 59,
+   "file": "asm33_p59.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "472a4ad4912a1772e08747492e875a910c2fb96621446c1c22c9530af9a4ebb7",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 34,
+   "assembly_name": "Handle Bar Assly",
+   "page": 60,
+   "file": "asm34_p60.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "c769ba3dbefc9eaa7e1c78ca9a7212bba56c89b638416b73ca7e1e9735198a81",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 34,
+   "assembly_name": "Handle Bar Assly",
+   "page": 61,
+   "file": "asm34_p61.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "c769ba3dbefc9eaa7e1c78ca9a7212bba56c89b638416b73ca7e1e9735198a81",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 35,
+   "assembly_name": "Front Fork",
+   "page": 62,
+   "file": "asm35_p62.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "a9b60c70a1095569f7fd0ff774cefe4eea62a1db005775b839f37c7b53fa639a",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 35,
+   "assembly_name": "Front Fork",
+   "page": 63,
+   "file": "asm35_p63.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "a9b60c70a1095569f7fd0ff774cefe4eea62a1db005775b839f37c7b53fa639a",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 36,
+   "assembly_name": "Front Fork Cover",
+   "page": 64,
+   "file": "asm36_p64.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "fc9fffd30436b996120a1fb7d6b8ad074e6d9ddaefe8e4abedb33308517c7f49",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 37,
+   "assembly_name": "Petrol Tank, Cap Tank and Gauge Fuel",
+   "page": 65,
+   "file": "asm37_p65.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "d7529b5100e1eabe48da22135867684cd0c3094e38356b6849a5cdc3f2b66594",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 38,
+   "assembly_name": "Fittings - Petrol Tank Cover",
+   "page": 66,
+   "file": "asm38_p66.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "342063cca7dc8314c17961590e2db237039605216283c5f55bea6a9447083a76",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 38,
+   "assembly_name": "Fittings - Petrol Tank Cover",
+   "page": 67,
+   "file": "asm38_p67.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "342063cca7dc8314c17961590e2db237039605216283c5f55bea6a9447083a76",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 39,
+   "assembly_name": "Fittings - Side Covers & Seat Cowl",
+   "page": 68,
+   "file": "asm39_p68.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "7362626da3d2efbbab83b375a3de2a3abcd3f638059ac88af796381cc5bde117",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 39,
+   "assembly_name": "Fittings - Side Covers & Seat Cowl",
+   "page": 69,
+   "file": "asm39_p69.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "7362626da3d2efbbab83b375a3de2a3abcd3f638059ac88af796381cc5bde117",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 40,
+   "assembly_name": "Head Lamp & Fairing",
+   "page": 70,
+   "file": "asm40_p70.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "57ed1228b329c18453ee0a3d1936a1ee76c4e1a2e4fe5a1e5ae7a74d1305c434",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 40,
+   "assembly_name": "Head Lamp & Fairing",
+   "page": 71,
+   "file": "asm40_p71.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "57ed1228b329c18453ee0a3d1936a1ee76c4e1a2e4fe5a1e5ae7a74d1305c434",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 41,
+   "assembly_name": "Instrument Cluster & Cover Fairing",
+   "page": 72,
+   "file": "asm41_p72.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "be3b46a4c06002d063ddc56f26eab4831b4cceb7d24028fcd98f3f7f1b36fcca",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 41,
+   "assembly_name": "Instrument Cluster & Cover Fairing",
+   "page": 73,
+   "file": "asm41_p73.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "be3b46a4c06002d063ddc56f26eab4831b4cceb7d24028fcd98f3f7f1b36fcca",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 42,
+   "assembly_name": "Control Cables",
+   "page": 74,
+   "file": "asm42_p74.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "8199a0e5a49f05d223e0c55139c0a6380971cf0610a6b48f6659845f5c03f677",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 43,
+   "assembly_name": "Indicator Light Assembly",
+   "page": 75,
+   "file": "asm43_p75.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "36028eb7aef8324cc3096fe79cc4be8c3ee08beb752902dfdec2b4932816f815",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 44,
+   "assembly_name": "Number Plate / Tail Lamp Assembly",
+   "page": 76,
+   "file": "asm44_p76.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "d19df0802f58b8c1c61d614de92374dab9bb6a5056ec7a9234c33102c7018cc2",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 45,
+   "assembly_name": "Electrical Equipments & ECU Assembly - ISG Version",
+   "page": 77,
+   "file": "asm45_p77.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "b716f21d411231a089ff3eb5fead5647632786a06b88c4485b24ca2c1d8d1ad0",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 45,
+   "assembly_name": "Electrical Equipments & ECU Assembly - ISG Version",
+   "page": 78,
+   "file": "asm45_p78.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "b716f21d411231a089ff3eb5fead5647632786a06b88c4485b24ca2c1d8d1ad0",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 46,
+   "assembly_name": "Tool Kit",
+   "page": 79,
+   "file": "asm46_p79.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "ef02b1880489ed851361763971f01fb7f9783278e465954a3790bf54a9537e02",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 47,
+   "assembly_name": "Accessories / Grab Handle",
+   "page": 80,
+   "file": "asm47_p80.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "b06ba42de564f1e42881f2242514096120b47e1855dfdf1833194cc517db8138",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 47,
+   "assembly_name": "Accessories / Grab Handle",
+   "page": 81,
+   "file": "asm47_p81.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "b06ba42de564f1e42881f2242514096120b47e1855dfdf1833194cc517db8138",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 48,
+   "assembly_name": "Painted Parts and Decals - ISG Version",
+   "page": 82,
+   "file": "asm48_p82.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "0e35997c4ff432497d807e733c7a193caaae9b487496ed9c476f6666a90b7802",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 48,
+   "assembly_name": "Painted Parts and Decals - ISG Version",
+   "page": 83,
+   "file": "asm48_p83.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "0e35997c4ff432497d807e733c7a193caaae9b487496ed9c476f6666a90b7802",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 48,
+   "assembly_name": "Painted Parts and Decals - ISG Version",
+   "page": 84,
+   "file": "asm48_p84.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "0e35997c4ff432497d807e733c7a193caaae9b487496ed9c476f6666a90b7802",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 48,
+   "assembly_name": "Painted Parts and Decals - ISG Version",
+   "page": 85,
+   "file": "asm48_p85.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "0e35997c4ff432497d807e733c7a193caaae9b487496ed9c476f6666a90b7802",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 48,
+   "assembly_name": "Painted Parts and Decals - ISG Version",
+   "page": 86,
+   "file": "asm48_p86.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "0e35997c4ff432497d807e733c7a193caaae9b487496ed9c476f6666a90b7802",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 48,
+   "assembly_name": "Painted Parts and Decals - ISG Version",
+   "page": 87,
+   "file": "asm48_p87.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "0e35997c4ff432497d807e733c7a193caaae9b487496ed9c476f6666a90b7802",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  },
+  {
+   "assembly_number": 48,
+   "assembly_name": "Painted Parts and Decals - ISG Version",
+   "page": 88,
+   "file": "asm48_p88.png",
+   "width": 973,
+   "height": 1213,
+   "sha256": "0e35997c4ff432497d807e733c7a193caaae9b487496ed9c476f6666a90b7802",
+   "clip_points": [
+    53.3,
+    81.6,
+    403.2,
+    517.9
+   ]
+  }
+ ],
+ "pages_without_diagram": []
+}

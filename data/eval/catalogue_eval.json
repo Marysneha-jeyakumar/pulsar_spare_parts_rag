@@ -1,0 +1,1684 @@
+{
+ "version": 1,
+ "description": "Full-catalogue retrieval evaluation (88-page Pulsar N-125 catalogue). 'expected' lists acceptable results as 'PARTNUMBER@ASSEMBLY'; any listed result counts as a hit and shared parts list every assembly they belong to. All expected values were derived from the verified database. Splits were fixed before any retrieval tuning: tune on 'dev', report 'heldout' once.",
+ "queries": [
+  {
+   "category": "exact_part_number",
+   "type": "positive",
+   "query": "jz511082",
+   "expected": [
+    "JZ511082@1"
+   ],
+   "evidence": "exact",
+   "id": "P-EXAC-01",
+   "split": "dev"
+  },
+  {
+   "category": "exact_part_number",
+   "type": "positive",
+   "query": "tell me about 56JZA728",
+   "expected": [
+    "56JZA728@2"
+   ],
+   "evidence": "exact",
+   "id": "P-EXAC-02",
+   "split": "heldout"
+  },
+  {
+   "category": "exact_part_number",
+   "type": "positive",
+   "query": "what is JZ511232?",
+   "expected": [
+    "JZ511232@3"
+   ],
+   "evidence": "exact",
+   "id": "P-EXAC-03",
+   "split": "dev"
+  },
+  {
+   "category": "exact_part_number",
+   "type": "positive",
+   "query": "part JZ511242",
+   "expected": [
+    "JZ511242@4"
+   ],
+   "evidence": "exact",
+   "id": "P-EXAC-04",
+   "split": "heldout"
+  },
+  {
+   "category": "exact_part_number",
+   "type": "positive",
+   "query": "36jz0235",
+   "expected": [
+    "36JZ0235@5"
+   ],
+   "evidence": "exact",
+   "id": "P-EXAC-05",
+   "split": "dev"
+  },
+  {
+   "category": "exact_part_number",
+   "type": "positive",
+   "query": "tell me about JZ531035",
+   "expected": [
+    "JZ531035@6"
+   ],
+   "evidence": "exact",
+   "id": "P-EXAC-06",
+   "split": "heldout"
+  },
+  {
+   "category": "exact_part_number",
+   "type": "positive",
+   "query": "what is JZ551028?",
+   "expected": [
+    "JZ551028@7"
+   ],
+   "evidence": "exact",
+   "id": "P-EXAC-07",
+   "split": "dev"
+  },
+  {
+   "category": "exact_part_number",
+   "type": "positive",
+   "query": "part JZ561020",
+   "expected": [
+    "JZ561020@8"
+   ],
+   "evidence": "exact",
+   "id": "P-EXAC-08",
+   "split": "heldout"
+  },
+  {
+   "category": "exact_part_number",
+   "type": "positive",
+   "query": "pf561215",
+   "expected": [
+    "PF561215@9"
+   ],
+   "evidence": "exact",
+   "id": "P-EXAC-09",
+   "split": "dev"
+  },
+  {
+   "category": "exact_part_number",
+   "type": "positive",
+   "query": "tell me about JZ501039",
+   "expected": [
+    "JZ501039@10"
+   ],
+   "evidence": "exact",
+   "id": "P-EXAC-10",
+   "split": "heldout"
+  },
+  {
+   "category": "exact_part_number",
+   "type": "positive",
+   "query": "what is 52JZ3145?",
+   "expected": [
+    "52JZ3145@11"
+   ],
+   "evidence": "exact",
+   "id": "P-EXAC-11",
+   "split": "dev"
+  },
+  {
+   "category": "exact_part_number",
+   "type": "positive",
+   "query": "part 52JZ3144",
+   "expected": [
+    "52JZ3144@12"
+   ],
+   "evidence": "exact",
+   "id": "P-EXAC-12",
+   "split": "heldout"
+  },
+  {
+   "category": "exact_part_number",
+   "type": "positive",
+   "query": "52jz3149",
+   "expected": [
+    "52JZ3149@13"
+   ],
+   "evidence": "exact",
+   "id": "P-EXAC-13",
+   "split": "dev"
+  },
+  {
+   "category": "exact_part_number",
+   "type": "positive",
+   "query": "tell me about JZ551423",
+   "expected": [
+    "JZ551423@14"
+   ],
+   "evidence": "exact",
+   "id": "P-EXAC-14",
+   "split": "heldout"
+  },
+  {
+   "category": "exact_part_number",
+   "type": "positive",
+   "query": "what is JZ621010?",
+   "expected": [
+    "JZ621010@15"
+   ],
+   "evidence": "exact",
+   "id": "P-EXAC-15",
+   "split": "dev"
+  },
+  {
+   "category": "exact_part_number",
+   "type": "positive",
+   "query": "part JZ581115",
+   "expected": [
+    "JZ581115@16"
+   ],
+   "evidence": "exact",
+   "id": "P-EXAC-16",
+   "split": "heldout"
+  },
+  {
+   "category": "exact_part_number",
+   "type": "positive",
+   "query": "bf171623",
+   "expected": [
+    "BF171623@17"
+   ],
+   "evidence": "exact",
+   "id": "P-EXAC-17",
+   "split": "dev"
+  },
+  {
+   "category": "exact_part_number",
+   "type": "positive",
+   "query": "tell me about JZ591321",
+   "expected": [
+    "JZ591321@18"
+   ],
+   "evidence": "exact",
+   "id": "P-EXAC-18",
+   "split": "heldout"
+  },
+  {
+   "category": "exact_part_number",
+   "type": "positive",
+   "query": "what is JZ351039?",
+   "expected": [
+    "JZ351039@19"
+   ],
+   "evidence": "exact",
+   "id": "P-EXAC-19",
+   "split": "dev"
+  },
+  {
+   "category": "exact_part_number",
+   "type": "positive",
+   "query": "part JZ191049",
+   "expected": [
+    "JZ191049@20"
+   ],
+   "evidence": "exact",
+   "id": "P-EXAC-20",
+   "split": "heldout"
+  },
+  {
+   "category": "shared_part",
+   "type": "positive",
+   "query": "tell me about JV541007",
+   "expected": [
+    "JV541007@1",
+    "JV541007@11",
+    "JV541007@12",
+    "JV541007@13"
+   ],
+   "evidence": "exact",
+   "id": "P-SHAR-01",
+   "split": "dev"
+  },
+  {
+   "category": "shared_part",
+   "type": "positive",
+   "query": "kpbf6203",
+   "expected": [
+    "KPBF6203@10",
+    "KPBF6203@11",
+    "KPBF6203@4"
+   ],
+   "evidence": "exact",
+   "id": "P-SHAR-02",
+   "split": "heldout"
+  },
+  {
+   "category": "shared_part",
+   "type": "positive",
+   "query": "tell me about LDA00058",
+   "expected": [
+    "LDA00058@4",
+    "LDA00058@7"
+   ],
+   "evidence": "exact",
+   "id": "P-SHAR-03",
+   "split": "dev"
+  },
+  {
+   "category": "shared_part",
+   "type": "positive",
+   "query": "39218106",
+   "expected": [
+    "39218106@11",
+    "39218106@5"
+   ],
+   "evidence": "exact",
+   "id": "P-SHAR-04",
+   "split": "heldout"
+  },
+  {
+   "category": "shared_part",
+   "type": "positive",
+   "query": "tell me about 36JZ0239",
+   "expected": [
+    "36JZ0239@14",
+    "36JZ0239@6"
+   ],
+   "evidence": "exact",
+   "id": "P-SHAR-05",
+   "split": "dev"
+  },
+  {
+   "category": "shared_part",
+   "type": "positive",
+   "query": "01100905",
+   "expected": [
+    "01100905@24",
+    "01100905@9"
+   ],
+   "evidence": "exact",
+   "id": "P-SHAR-06",
+   "split": "heldout"
+  },
+  {
+   "category": "shared_part",
+   "type": "positive",
+   "query": "tell me about JL561410",
+   "expected": [
+    "JL561410@24",
+    "JL561410@9"
+   ],
+   "evidence": "exact",
+   "id": "P-SHAR-07",
+   "split": "dev"
+  },
+  {
+   "category": "shared_part",
+   "type": "positive",
+   "query": "kpbf6201",
+   "expected": [
+    "KPBF6201@10",
+    "KPBF6201@11",
+    "KPBF6201@14"
+   ],
+   "evidence": "exact",
+   "id": "P-SHAR-08",
+   "split": "heldout"
+  },
+  {
+   "category": "shared_part",
+   "type": "positive",
+   "query": "tell me about AA101437",
+   "expected": [
+    "AA101437@10",
+    "AA101437@11"
+   ],
+   "evidence": "exact",
+   "id": "P-SHAR-09",
+   "split": "dev"
+  },
+  {
+   "category": "shared_part",
+   "type": "positive",
+   "query": "kaed0655",
+   "expected": [
+    "KAED0655@10",
+    "KAED0655@11",
+    "KAED0655@13"
+   ],
+   "evidence": "exact",
+   "id": "P-SHAR-10",
+   "split": "heldout"
+  },
+  {
+   "category": "unique_description",
+   "type": "positive",
+   "query": "cover assembly head cylinder",
+   "expected": [
+    "JZ511082@1"
+   ],
+   "evidence": "exact",
+   "id": "P-UNIQ-01",
+   "split": "dev"
+  },
+  {
+   "category": "unique_description",
+   "type": "positive",
+   "query": "bolt flanged m8x1",
+   "expected": [
+    "DH102125@4"
+   ],
+   "evidence": "exact",
+   "id": "P-UNIQ-02",
+   "split": "heldout"
+  },
+  {
+   "category": "unique_description",
+   "type": "positive",
+   "query": "nut sprocket drive lock",
+   "expected": [
+    "LCD00001@6"
+   ],
+   "evidence": "exact",
+   "id": "P-UNIQ-03",
+   "split": "dev"
+  },
+  {
+   "category": "unique_description",
+   "type": "positive",
+   "query": "gear driven first",
+   "expected": [
+    "JZ551219@7"
+   ],
+   "evidence": "exact",
+   "id": "P-UNIQ-04",
+   "split": "heldout"
+  },
+  {
+   "category": "unique_description",
+   "type": "positive",
+   "query": "nut hex m6x1",
+   "expected": [
+    "KCAM0605@9"
+   ],
+   "evidence": "exact",
+   "id": "P-UNIQ-05",
+   "split": "dev"
+  },
+  {
+   "category": "unique_description",
+   "type": "positive",
+   "query": "wheel clutch fcc make",
+   "expected": [
+    "YJZ51012@14"
+   ],
+   "evidence": "exact",
+   "id": "P-UNIQ-06",
+   "split": "heldout"
+  },
+  {
+   "category": "unique_description",
+   "type": "positive",
+   "query": "lever assembly kick",
+   "expected": [
+    "JZ621206@15"
+   ],
+   "evidence": "exact",
+   "id": "P-UNIQ-07",
+   "split": "dev"
+  },
+  {
+   "category": "unique_description",
+   "type": "positive",
+   "query": "gasket exhaust",
+   "expected": [
+    "JZ591288@18"
+   ],
+   "evidence": "exact",
+   "id": "P-UNIQ-08",
+   "split": "heldout"
+  },
+  {
+   "category": "unique_description",
+   "type": "positive",
+   "query": "frame assembly",
+   "expected": [
+    "JZ111551@22"
+   ],
+   "evidence": "exact",
+   "id": "P-UNIQ-09",
+   "split": "dev"
+  },
+  {
+   "category": "unique_description",
+   "type": "positive",
+   "query": "shockabsorber rear",
+   "expected": [
+    "JZ122064@23"
+   ],
+   "evidence": "exact",
+   "id": "P-UNIQ-10",
+   "split": "heldout"
+  },
+  {
+   "category": "unique_description",
+   "type": "positive",
+   "query": "cover assembly chain",
+   "expected": [
+    "JZ181752@25"
+   ],
+   "evidence": "exact",
+   "id": "P-UNIQ-11",
+   "split": "dev"
+  },
+  {
+   "category": "unique_description",
+   "type": "positive",
+   "query": "cylinder assembly master front",
+   "expected": [
+    "JR131865@29"
+   ],
+   "evidence": "exact",
+   "id": "P-UNIQ-12",
+   "split": "heldout"
+  },
+  {
+   "category": "unique_description",
+   "type": "positive",
+   "query": "drive chain lock",
+   "expected": [
+    "JD141003@31"
+   ],
+   "evidence": "exact",
+   "id": "P-UNIQ-13",
+   "split": "dev"
+  },
+  {
+   "category": "unique_description",
+   "type": "positive",
+   "query": "bolt flanged m6x1xl10xbrxprecoat",
+   "expected": [
+    "LAD00085@33"
+   ],
+   "evidence": "exact",
+   "id": "P-UNIQ-14",
+   "split": "heldout"
+  },
+  {
+   "category": "unique_description",
+   "type": "positive",
+   "query": "bracket upper satin black",
+   "expected": [
+    "56JZV54X@34"
+   ],
+   "evidence": "exact",
+   "id": "P-UNIQ-15",
+   "split": "dev"
+  },
+  {
+   "category": "unique_description",
+   "type": "positive",
+   "query": "clamp assembly",
+   "expected": [
+    "JZ131942@36"
+   ],
+   "evidence": "exact",
+   "id": "P-UNIQ-16",
+   "split": "heldout"
+  },
+  {
+   "category": "unique_description",
+   "type": "positive",
+   "query": "lamp assembly head",
+   "expected": [
+    "JZ401069@40"
+   ],
+   "evidence": "exact",
+   "id": "P-UNIQ-17",
+   "split": "dev"
+  },
+  {
+   "category": "unique_description",
+   "type": "positive",
+   "query": "cable pedal cylinder master",
+   "expected": [
+    "JH161235@42"
+   ],
+   "evidence": "exact",
+   "id": "P-UNIQ-18",
+   "split": "heldout"
+  },
+  {
+   "category": "unique_description",
+   "type": "positive",
+   "query": "band tool kit",
+   "expected": [
+    "DK221024@46"
+   ],
+   "evidence": "exact",
+   "id": "P-UNIQ-19",
+   "split": "dev"
+  },
+  {
+   "category": "unique_description",
+   "type": "positive",
+   "query": "tank flap lh eb black w cw red decal",
+   "expected": [
+    "52JZ3392@48"
+   ],
+   "evidence": "exact",
+   "id": "P-UNIQ-20",
+   "split": "heldout"
+  },
+  {
+   "category": "assembly_context",
+   "type": "positive",
+   "query": "bolt flanged m6x1 cover cylinder head cylinder head",
+   "expected": [
+    "JV541007@1"
+   ],
+   "evidence": "exact",
+   "id": "P-ASSE-01",
+   "split": "dev"
+  },
+  {
+   "category": "assembly_context",
+   "type": "positive",
+   "query": "washer plain small intake manifold throttle body",
+   "expected": [
+    "KDAA0408@2"
+   ],
+   "evidence": "exact",
+   "id": "P-ASSE-02",
+   "split": "heldout"
+  },
+  {
+   "category": "assembly_context",
+   "type": "positive",
+   "query": "bolt socket m6x1 intake manifold throttle body",
+   "expected": [
+    "KACC0630@2"
+   ],
+   "evidence": "exact",
+   "id": "P-ASSE-03",
+   "split": "dev"
+  },
+  {
+   "category": "assembly_context",
+   "type": "positive",
+   "query": "washer plain silencer",
+   "expected": [
+    "39242511@18"
+   ],
+   "evidence": "exact",
+   "id": "P-ASSE-04",
+   "split": "heldout"
+  },
+  {
+   "category": "assembly_context",
+   "type": "positive",
+   "query": "spacer crankshaft",
+   "expected": [
+    "JZ531024@6"
+   ],
+   "evidence": "exact",
+   "id": "P-ASSE-05",
+   "split": "dev"
+  },
+  {
+   "category": "assembly_context",
+   "type": "positive",
+   "query": "bush gear change mechanism",
+   "expected": [
+    "PD561236@9"
+   ],
+   "evidence": "exact",
+   "id": "P-ASSE-06",
+   "split": "heldout"
+  },
+  {
+   "category": "assembly_context",
+   "type": "positive",
+   "query": "spring torsion gear change mechanism",
+   "expected": [
+    "GL561049@9"
+   ],
+   "evidence": "exact",
+   "id": "P-ASSE-07",
+   "split": "dev"
+  },
+  {
+   "category": "assembly_context",
+   "type": "positive",
+   "query": "damper gear change mechanism",
+   "expected": [
+    "DH101509@9"
+   ],
+   "evidence": "exact",
+   "id": "P-ASSE-08",
+   "split": "heldout"
+  },
+  {
+   "category": "assembly_context",
+   "type": "positive",
+   "query": "bolt flanged small gear change mechanism",
+   "expected": [
+    "KAED0622@9"
+   ],
+   "evidence": "exact",
+   "id": "P-ASSE-09",
+   "split": "dev"
+  },
+  {
+   "category": "assembly_context",
+   "type": "positive",
+   "query": "ring o gear change mechanism",
+   "expected": [
+    "01100905@9"
+   ],
+   "evidence": "exact",
+   "id": "P-ASSE-10",
+   "split": "heldout"
+  },
+  {
+   "category": "assembly_context",
+   "type": "positive",
+   "query": "bearing ball c3 clearances engine crankcase rh oil pump",
+   "expected": [
+    "KPBF6201@10"
+   ],
+   "evidence": "exact",
+   "id": "P-ASSE-11",
+   "split": "dev"
+  },
+  {
+   "category": "assembly_context",
+   "type": "positive",
+   "query": "seal oil cover clutch",
+   "expected": [
+    "JZ541243@12"
+   ],
+   "evidence": "exact",
+   "id": "P-ASSE-12",
+   "split": "heldout"
+  },
+  {
+   "category": "repeated_description",
+   "type": "positive",
+   "query": "bolt flanged m6x1",
+   "expected": [
+    "JV541007@1",
+    "JV541007@11",
+    "JV541007@12",
+    "JV541007@13",
+    "KADC0614@38",
+    "KADD0608@45",
+    "KADD0610@16",
+    "KADD0610@36",
+    "KADD0610@44",
+    "KADD0612@19",
+    "KADD0612@22",
+    "KADD0612@26",
+    "KADD0612@40",
+    "KADD0612@41",
+    "KADD0616@19",
+    "KADD0620@20",
+    "KADD0625@14",
+    "KADD0625@37",
+    "KADF0612@17",
+    "KADF0612@39",
+    "KADF0616@39",
+    "KADF0618@19",
+    "KADF0635@32",
+    "LAD00202@32",
+    "LAD00318@23",
+    "LAE00015@9",
+    "LAE00042@4",
+    "LAE00099@8"
+   ],
+   "evidence": "exact",
+   "id": "P-REPE-01",
+   "split": "dev"
+  },
+  {
+   "category": "repeated_description",
+   "type": "positive",
+   "query": "washer plain",
+   "expected": [
+    "39024011@14",
+    "39130911@25",
+    "39242511@18",
+    "39256611@31",
+    "JL561410@24",
+    "JL561410@9",
+    "JZ151081@35",
+    "KDBA0818@24",
+    "LDA00017@32",
+    "LDA00055@7",
+    "LDA00056@7",
+    "LDA00058@4",
+    "LDA00058@7",
+    "LDA00089@39",
+    "LDB00007@41",
+    "LDB00008@15",
+    "LDB00144@4"
+   ],
+   "evidence": "exact",
+   "id": "P-REPE-02",
+   "split": "heldout"
+  },
+  {
+   "category": "repeated_description",
+   "type": "positive",
+   "query": "washer plain small",
+   "expected": [
+    "KDAA0408@2",
+    "KDAA0611@33",
+    "KDAA0816@24",
+    "KDAA1222@28",
+    "KDAB0510@39",
+    "KDAB0611@32",
+    "KDAB0816@32",
+    "KDAB1018@38"
+   ],
+   "evidence": "exact",
+   "id": "P-REPE-03",
+   "split": "dev"
+  },
+  {
+   "category": "repeated_description",
+   "type": "positive",
+   "query": "damper",
+   "expected": [
+    "DD101097@15",
+    "DG141019@37",
+    "DH101509@9",
+    "JA621206@15",
+    "JF161032@33",
+    "JP191007@20",
+    "JY113890@33",
+    "JZ113257@27"
+   ],
+   "evidence": "exact",
+   "id": "P-REPE-04",
+   "split": "heldout"
+  },
+  {
+   "category": "repeated_description",
+   "type": "positive",
+   "query": "grommet",
+   "expected": [
+    "JP181279@20",
+    "JP181279@41",
+    "JR113836@26",
+    "JR181781@40",
+    "JZ181524@40",
+    "JZ181525@40",
+    "Jr181387@41",
+    "TA181308@25"
+   ],
+   "evidence": "exact",
+   "id": "P-REPE-05",
+   "split": "dev"
+  },
+  {
+   "category": "repeated_description",
+   "type": "positive",
+   "query": "nut hex flanged",
+   "expected": [
+    "KCGA0808@21",
+    "KCGA0808@47",
+    "KCGC0505@26",
+    "KCGC0505@37",
+    "KCGC0606@17",
+    "KCGC0606@26",
+    "KCGC0606@40"
+   ],
+   "evidence": "exact",
+   "id": "P-REPE-06",
+   "split": "heldout"
+  },
+  {
+   "category": "repeated_description",
+   "type": "positive",
+   "query": "ring o",
+   "expected": [
+    "01100905@24",
+    "01100905@9",
+    "01170122@32",
+    "30141031@24",
+    "59210023@11"
+   ],
+   "evidence": "exact",
+   "id": "P-REPE-07",
+   "split": "dev"
+  },
+  {
+   "category": "repeated_description",
+   "type": "positive",
+   "query": "spacer",
+   "expected": [
+    "DS151058@28",
+    "JL131211@31",
+    "JZ181926@25",
+    "JZ531024@6"
+   ],
+   "evidence": "exact",
+   "id": "P-REPE-08",
+   "split": "heldout"
+  },
+  {
+   "category": "synonym",
+   "type": "positive",
+   "query": "tire",
+   "expected": [
+    "DK151026@28",
+    "DK151026@31",
+    "JF131010@28",
+    "JF131222@31"
+   ],
+   "evidence": "equivalent",
+   "id": "P-SYNO-01",
+   "split": "dev"
+  },
+  {
+   "category": "synonym",
+   "type": "positive",
+   "query": "tubeless tire valve",
+   "expected": [
+    "DK151026@28",
+    "DK151026@31"
+   ],
+   "evidence": "equivalent",
+   "id": "P-SYNO-02",
+   "split": "heldout"
+  },
+  {
+   "category": "synonym",
+   "type": "positive",
+   "query": "brake rotor",
+   "expected": [
+    "JZ131949@28"
+   ],
+   "evidence": "equivalent",
+   "id": "P-SYNO-03",
+   "split": "dev"
+  },
+  {
+   "category": "synonym",
+   "type": "positive",
+   "query": "snap ring",
+   "expected": [
+    "KEAB1010@32",
+    "KEAB1210@15",
+    "KEAB1610@15",
+    "KEBB3515@28"
+   ],
+   "evidence": "related",
+   "id": "P-SYNO-04",
+   "split": "heldout"
+  },
+  {
+   "category": "synonym",
+   "type": "positive",
+   "query": "retaining ring",
+   "expected": [
+    "KEAB1010@32",
+    "KEAB1210@15",
+    "KEAB1610@15",
+    "KEBB3515@28"
+   ],
+   "evidence": "related",
+   "id": "P-SYNO-05",
+   "split": "dev"
+  },
+  {
+   "category": "synonym",
+   "type": "positive",
+   "query": "grease seal",
+   "expected": [
+    "30151033@28",
+    "31181108@35",
+    "39104319@11",
+    "39199819@33",
+    "DE151008@28",
+    "DK151012@31",
+    "JZ541243@12",
+    "PD551071@11",
+    "PF121073@35"
+   ],
+   "evidence": "related",
+   "id": "P-SYNO-06",
+   "split": "heldout"
+  },
+  {
+   "category": "synonym",
+   "type": "positive",
+   "query": "collar",
+   "expected": [
+    "DE151006@28",
+    "DS151058@28",
+    "JL131211@31",
+    "JZ181926@25",
+    "JZ531024@6",
+    "YJZ51006@35"
+   ],
+   "evidence": "related",
+   "id": "P-SYNO-07",
+   "split": "dev"
+  },
+  {
+   "category": "synonym",
+   "type": "positive",
+   "query": "speedo",
+   "expected": [
+    "DE151012@28"
+   ],
+   "evidence": "related",
+   "id": "P-SYNO-08",
+   "split": "heldout"
+  },
+  {
+   "category": "typo",
+   "type": "positive",
+   "query": "body thrttle assembly",
+   "expected": [
+    "JE611215@2",
+    "JZ161225@42"
+   ],
+   "evidence": "typo",
+   "id": "P-TYPO-01",
+   "split": "dev"
+  },
+  {
+   "category": "typo",
+   "type": "positive",
+   "query": "cap injctor connector quick",
+   "expected": [
+    "DH121331@2",
+    "JZ611205@2"
+   ],
+   "evidence": "typo",
+   "id": "P-TYPO-02",
+   "split": "heldout"
+  },
+  {
+   "category": "typo",
+   "type": "positive",
+   "query": "motor steper",
+   "expected": [
+    "DY611202@2"
+   ],
+   "evidence": "typo",
+   "id": "P-TYPO-03",
+   "split": "dev"
+  },
+  {
+   "category": "typo",
+   "type": "positive",
+   "query": "sensor temerature pressure",
+   "expected": [
+    "DY351800@2",
+    "JE351407@5"
+   ],
+   "evidence": "typo",
+   "id": "P-TYPO-04",
+   "split": "heldout"
+  },
+  {
+   "category": "typo",
+   "type": "positive",
+   "query": "kit valve intake exhast",
+   "expected": [
+    "36JZ0293@3"
+   ],
+   "evidence": "typo",
+   "id": "P-TYPO-05",
+   "split": "dev"
+  },
+  {
+   "category": "typo",
+   "type": "positive",
+   "query": "camhaft assembly",
+   "expected": [
+    "JZ511240@4",
+    "JZ511242@4"
+   ],
+   "evidence": "typo",
+   "id": "P-TYPO-06",
+   "split": "heldout"
+  },
+  {
+   "category": "typo",
+   "type": "positive",
+   "query": "sprcket camshaft",
+   "expected": [
+    "36JZ0294@31",
+    "JZ511240@4",
+    "LCD00001@6"
+   ],
+   "evidence": "typo",
+   "id": "P-TYPO-07",
+   "split": "dev"
+  },
+  {
+   "category": "typo",
+   "type": "positive",
+   "query": "plate stoper",
+   "expected": [
+    "31181108@35",
+    "JZ113104@24",
+    "JZ511138@4",
+    "JZ541073@11",
+    "JZ541111@10"
+   ],
+   "evidence": "typo",
+   "id": "P-TYPO-08",
+   "split": "heldout"
+  },
+  {
+   "category": "typo",
+   "type": "positive",
+   "query": "chain preoated tensioner pivot bolt",
+   "expected": [
+    "DH101389@8",
+    "DH101648@14",
+    "PF511295@4"
+   ],
+   "evidence": "typo",
+   "id": "P-TYPO-09",
+   "split": "dev"
+  },
+  {
+   "category": "typo",
+   "type": "positive",
+   "query": "tenioner chain",
+   "expected": [
+    "JE521016@4",
+    "PF511295@4"
+   ],
+   "evidence": "typo",
+   "id": "P-TYPO-10",
+   "split": "heldout"
+  },
+  {
+   "category": "typo",
+   "type": "positive",
+   "query": "decmpression assembly",
+   "expected": [
+    "AN101323@4"
+   ],
+   "evidence": "typo",
+   "id": "P-TYPO-11",
+   "split": "dev"
+  },
+  {
+   "category": "typo",
+   "type": "positive",
+   "query": "crakshaft assembly",
+   "expected": [
+    "JZ531035@6"
+   ],
+   "evidence": "typo",
+   "id": "P-TYPO-12",
+   "split": "heldout"
+  },
+  {
+   "category": "natural",
+   "type": "positive",
+   "query": "do you have a bolt cylinder head k11?",
+   "expected": [
+    "JE511047@1"
+   ],
+   "evidence": "exact",
+   "id": "P-NATU-01",
+   "split": "dev"
+  },
+  {
+   "category": "natural",
+   "type": "positive",
+   "query": "what is the part number of the bolt flanged m5x0 8?",
+   "expected": [
+    "LAE00098@6"
+   ],
+   "evidence": "exact",
+   "id": "P-NATU-02",
+   "split": "heldout"
+  },
+  {
+   "category": "natural",
+   "type": "positive",
+   "query": "I need the pin dowel",
+   "expected": [
+    "KHDA0408@10"
+   ],
+   "evidence": "exact",
+   "id": "P-NATU-03",
+   "split": "dev"
+  },
+  {
+   "category": "natural",
+   "type": "positive",
+   "query": "looking for tube drain",
+   "expected": [
+    "JP581018@16"
+   ],
+   "evidence": "exact",
+   "id": "P-NATU-04",
+   "split": "heldout"
+  },
+  {
+   "category": "natural",
+   "type": "positive",
+   "query": "do you have a cap steering?",
+   "expected": [
+    "JH151018@22"
+   ],
+   "evidence": "exact",
+   "id": "P-NATU-05",
+   "split": "dev"
+  },
+  {
+   "category": "natural",
+   "type": "positive",
+   "query": "what is the part number of the tray under?",
+   "expected": [
+    "JZ181019@26"
+   ],
+   "evidence": "exact",
+   "id": "P-NATU-06",
+   "split": "heldout"
+  },
+  {
+   "category": "natural",
+   "type": "positive",
+   "query": "I need the brake shoe kit non asbestos",
+   "expected": [
+    "JN131812@32"
+   ],
+   "evidence": "exact",
+   "id": "P-NATU-07",
+   "split": "dev"
+  },
+  {
+   "category": "natural",
+   "type": "positive",
+   "query": "looking for fork pipe spinning spring front fork endurance",
+   "expected": [
+    "YJZ51003@35"
+   ],
+   "evidence": "exact",
+   "id": "P-NATU-08",
+   "split": "heldout"
+  },
+  {
+   "category": "natural",
+   "type": "positive",
+   "query": "do you have a x thick nut?",
+   "expected": [
+    "KCAA0504@41"
+   ],
+   "evidence": "exact",
+   "id": "P-NATU-09",
+   "split": "dev"
+  },
+  {
+   "category": "natural",
+   "type": "positive",
+   "query": "what is the part number of the side cover assly lh purple fury?",
+   "expected": [
+    "52JZ3341@48"
+   ],
+   "evidence": "exact",
+   "id": "P-NATU-10",
+   "split": "heldout"
+  },
+  {
+   "category": "cross_assembly",
+   "type": "positive",
+   "query": "bearing",
+   "expected": [
+    "30151075@31",
+    "39198820@4",
+    "59200029@11",
+    "DJ181115@22",
+    "JH122013@23",
+    "JZ541073@11",
+    "JZ541111@10",
+    "KPAC6005@31",
+    "KPBB6202@31",
+    "KPBB6301@28",
+    "KPBB6302@31",
+    "KPBF6201@10",
+    "KPBF6201@11",
+    "KPBF6201@14",
+    "KPBF6203@10",
+    "KPBF6203@11",
+    "KPBF6203@4",
+    "KPBF6305@6"
+   ],
+   "evidence": "exact",
+   "id": "P-CROS-01",
+   "split": "dev"
+  },
+  {
+   "category": "cross_assembly",
+   "type": "positive",
+   "query": "oil seal",
+   "expected": [
+    "30151033@28",
+    "31181108@35",
+    "39104319@11",
+    "39199819@33",
+    "DE151008@28",
+    "DK151012@31",
+    "JZ541243@12",
+    "PD551071@11",
+    "PF121073@35"
+   ],
+   "evidence": "exact",
+   "id": "P-CROS-02",
+   "split": "heldout"
+  },
+  {
+   "category": "cross_assembly",
+   "type": "positive",
+   "query": "spark plug",
+   "expected": [
+    "DD111012@19",
+    "DD111048@19",
+    "DH111013@19",
+    "DK111028@19"
+   ],
+   "evidence": "exact",
+   "id": "P-CROS-03",
+   "split": "dev"
+  },
+  {
+   "category": "cross_assembly",
+   "type": "positive",
+   "query": "piston",
+   "expected": [
+    "30181020@35",
+    "36JZ0235@5",
+    "36JZ0236@5"
+   ],
+   "evidence": "exact",
+   "id": "P-CROS-04",
+   "split": "heldout"
+  },
+  {
+   "category": "cross_assembly",
+   "type": "positive",
+   "query": "clutch plate",
+   "expected": [
+    "36JZ0307@14",
+    "36JZ0309@14"
+   ],
+   "evidence": "exact",
+   "id": "P-CROS-05",
+   "split": "dev"
+  },
+  {
+   "category": "cross_assembly",
+   "type": "positive",
+   "query": "speedometer",
+   "expected": [
+    "DE151012@28"
+   ],
+   "evidence": "exact",
+   "id": "P-CROS-06",
+   "split": "heldout"
+  },
+  {
+   "category": "parent_context",
+   "type": "positive",
+   "query": "sprocket rear wheel",
+   "expected": [
+    "36JZ0294@31"
+   ],
+   "evidence": "exact",
+   "id": "P-PARE-01",
+   "split": "dev"
+  },
+  {
+   "category": "parent_context",
+   "type": "positive",
+   "query": "copper front fork",
+   "expected": [
+    "30181026@35"
+   ],
+   "evidence": "exact",
+   "id": "P-PARE-02",
+   "split": "heldout"
+  },
+  {
+   "category": "parent_context",
+   "type": "positive",
+   "query": "assembly clutch",
+   "expected": [
+    "JZ551423@14"
+   ],
+   "evidence": "exact",
+   "id": "P-PARE-03",
+   "split": "dev"
+  },
+  {
+   "category": "parent_context",
+   "type": "positive",
+   "query": "plain crankshaft",
+   "expected": [
+    "LDA00025@6"
+   ],
+   "evidence": "exact",
+   "id": "P-PARE-04",
+   "split": "heldout"
+  },
+  {
+   "category": "parent_context",
+   "type": "positive",
+   "query": "spring front master cylinder",
+   "expected": [
+    "36JD0091@29"
+   ],
+   "evidence": "exact",
+   "id": "P-PARE-05",
+   "split": "dev"
+  },
+  {
+   "category": "parent_context",
+   "type": "positive",
+   "query": "flanged rear brake pedal",
+   "expected": [
+    "LAD00085@33"
+   ],
+   "evidence": "exact",
+   "id": "P-PARE-06",
+   "split": "heldout"
+  },
+  {
+   "category": "parent_context",
+   "type": "positive",
+   "query": "assembly cylinder piston",
+   "expected": [
+    "36JZ0235@5"
+   ],
+   "evidence": "exact",
+   "id": "P-PARE-07",
+   "split": "dev"
+  },
+  {
+   "category": "parent_context",
+   "type": "positive",
+   "query": "assly crankcase lh",
+   "expected": [
+    "52JZ3145@11"
+   ],
+   "evidence": "exact",
+   "id": "P-PARE-08",
+   "split": "heldout"
+  },
+  {
+   "category": "parent_context",
+   "type": "positive",
+   "query": "assembly frame frame fittings",
+   "expected": [
+    "JZ111551@22"
+   ],
+   "evidence": "exact",
+   "id": "P-PARE-09",
+   "split": "dev"
+  },
+  {
+   "category": "parent_context",
+   "type": "positive",
+   "query": "assembly swing arm rear",
+   "expected": [
+    "JZ122063@23"
+   ],
+   "evidence": "exact",
+   "id": "P-PARE-10",
+   "split": "heldout"
+  },
+  {
+   "category": "absent_part",
+   "type": "negative",
+   "query": "turbocharger",
+   "expected": [],
+   "evidence": "none",
+   "id": "N-ABSE-01",
+   "split": "dev"
+  },
+  {
+   "category": "absent_part",
+   "type": "negative",
+   "query": "radiator",
+   "expected": [],
+   "evidence": "none",
+   "id": "N-ABSE-02",
+   "split": "heldout"
+  },
+  {
+   "category": "absent_part",
+   "type": "negative",
+   "query": "airbag",
+   "expected": [],
+   "evidence": "none",
+   "id": "N-ABSE-03",
+   "split": "dev"
+  },
+  {
+   "category": "absent_part",
+   "type": "negative",
+   "query": "windshield wiper",
+   "expected": [],
+   "evidence": "none",
+   "id": "N-ABSE-04",
+   "split": "heldout"
+  },
+  {
+   "category": "absent_part",
+   "type": "negative",
+   "query": "air conditioner",
+   "expected": [],
+   "evidence": "none",
+   "id": "N-ABSE-05",
+   "split": "dev"
+  },
+  {
+   "category": "absent_part",
+   "type": "negative",
+   "query": "gps tracker",
+   "expected": [],
+   "evidence": "none",
+   "id": "N-ABSE-06",
+   "split": "heldout"
+  },
+  {
+   "category": "absent_part",
+   "type": "negative",
+   "query": "fuel injector pump",
+   "expected": [],
+   "evidence": "none",
+   "id": "N-ABSE-07",
+   "split": "dev"
+  },
+  {
+   "category": "absent_part",
+   "type": "negative",
+   "query": "exhaust catalytic converter sensor",
+   "expected": [],
+   "evidence": "none",
+   "id": "N-ABSE-08",
+   "split": "heldout"
+  },
+  {
+   "category": "absent_part",
+   "type": "negative",
+   "query": "cd player",
+   "expected": [],
+   "evidence": "none",
+   "id": "N-ABSE-09",
+   "split": "dev"
+  },
+  {
+   "category": "absent_part",
+   "type": "negative",
+   "query": "sunroof",
+   "expected": [],
+   "evidence": "none",
+   "id": "N-ABSE-10",
+   "split": "heldout"
+  },
+  {
+   "category": "absent_part",
+   "type": "negative",
+   "query": "steering wheel",
+   "expected": [],
+   "evidence": "none",
+   "id": "N-ABSE-11",
+   "split": "dev"
+  },
+  {
+   "category": "absent_part",
+   "type": "negative",
+   "query": "differential gear",
+   "expected": [],
+   "evidence": "none",
+   "id": "N-ABSE-12",
+   "split": "heldout"
+  },
+  {
+   "category": "other_model",
+   "type": "negative",
+   "query": "clutch plate for the Pulsar 150",
+   "expected": [],
+   "evidence": "none",
+   "id": "N-OTHE-01",
+   "split": "dev"
+  },
+  {
+   "category": "other_model",
+   "type": "negative",
+   "query": "front tyre for Apache RTR",
+   "expected": [],
+   "evidence": "none",
+   "id": "N-OTHE-02",
+   "split": "heldout"
+  },
+  {
+   "category": "other_model",
+   "type": "negative",
+   "query": "chain sprocket for Splendor",
+   "expected": [],
+   "evidence": "none",
+   "id": "N-OTHE-03",
+   "split": "dev"
+  },
+  {
+   "category": "other_model",
+   "type": "negative",
+   "query": "do you have a spark plug for the Honda Shine?",
+   "expected": [],
+   "evidence": "none",
+   "id": "N-OTHE-04",
+   "split": "heldout"
+  },
+  {
+   "category": "modifier_conflict",
+   "type": "negative",
+   "query": "rear axle",
+   "expected": [],
+   "evidence": "none",
+   "id": "N-MODI-01",
+   "split": "dev"
+  },
+  {
+   "category": "modifier_conflict",
+   "type": "negative",
+   "query": "rear fork",
+   "expected": [],
+   "evidence": "none",
+   "id": "N-MODI-02",
+   "split": "heldout"
+  },
+  {
+   "category": "modifier_conflict",
+   "type": "negative",
+   "query": "front swing arm",
+   "expected": [],
+   "evidence": "none",
+   "id": "N-MODI-03",
+   "split": "dev"
+  },
+  {
+   "category": "modifier_conflict",
+   "type": "negative",
+   "query": "rear disc caliper",
+   "expected": [],
+   "evidence": "none",
+   "id": "N-MODI-04",
+   "split": "heldout"
+  },
+  {
+   "category": "modifier_conflict",
+   "type": "negative",
+   "query": "front kick starter",
+   "expected": [],
+   "evidence": "none",
+   "id": "N-MODI-05",
+   "split": "dev"
+  },
+  {
+   "category": "modifier_conflict",
+   "type": "negative",
+   "query": "internal spark plug",
+   "expected": [],
+   "evidence": "none",
+   "id": "N-MODI-06",
+   "split": "heldout"
+  },
+  {
+   "category": "unrelated",
+   "type": "negative",
+   "query": "what is the capital of France?",
+   "expected": [],
+   "evidence": "none",
+   "id": "N-UNRE-01",
+   "split": "dev"
+  },
+  {
+   "category": "unrelated",
+   "type": "negative",
+   "query": "tell me a joke",
+   "expected": [],
+   "evidence": "none",
+   "id": "N-UNRE-02",
+   "split": "heldout"
+  },
+  {
+   "category": "unrelated",
+   "type": "negative",
+   "query": "how is the weather today?",
+   "expected": [],
+   "evidence": "none",
+   "id": "N-UNRE-03",
+   "split": "dev"
+  },
+  {
+   "category": "unrelated",
+   "type": "negative",
+   "query": "who won the match",
+   "expected": [],
+   "evidence": "none",
+   "id": "N-UNRE-04",
+   "split": "heldout"
+  },
+  {
+   "category": "unrelated",
+   "type": "negative",
+   "query": "recommend a good restaurant",
+   "expected": [],
+   "evidence": "none",
+   "id": "N-UNRE-05",
+   "split": "dev"
+  }
+ ]
+}

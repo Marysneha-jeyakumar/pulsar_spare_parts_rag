@@ -1,0 +1,175 @@
+{
+  "status": "APPROVED AND ENABLED (revision 3). Loaded by app/synonyms.py. Equivalent terms support normal retrieval; related terms can only produce labelled suggestions.",
+  "revision": 3,
+  "purpose": "Search-only wording aids. Synonyms help find records; they are never shown as catalogue facts. Every displayed value (part number, description, quantity, page) still comes from PostgreSQL and keeps its original formatting.",
+  "relations": {
+    "equivalent": "Same meaning (spelling variant, abbreviation or standard alternative name). May support normal retrieval and may lead to a confident match, reported as matched via a synonym.",
+    "related": "Similar function but NOT interchangeable. Can only ever produce a labelled 'Did you mean?' suggestion, never a confirmed result, and the answer says the term is only related."
+  },
+  "equivalent": [
+    {
+      "id": "E01",
+      "terms": ["tire", "tires"],
+      "maps_to": ["tyre"],
+      "catalogue_targets": [],
+      "note": "US spelling of tyre."
+    },
+    {
+      "id": "E02",
+      "terms": ["disk"],
+      "maps_to": ["disc"],
+      "catalogue_targets": [],
+      "note": "US spelling of disc."
+    },
+    {
+      "id": "E03",
+      "terms": ["brake rotor", "brake disk"],
+      "maps_to": ["disc", "brake"],
+      "catalogue_targets": ["DISC BRAKE DIA 240"],
+      "note": "A brake rotor / brake disk is the brake disc. 'Rotor' on its own is NOT included here (see R01)."
+    },
+    {
+      "id": "E04",
+      "terms": ["internal circlip"],
+      "maps_to": ["circlip", "internal"],
+      "catalogue_targets": ["CIRCLIP INTERNAL"],
+      "note": "The catalogue entry is an internal circlip. The words also match natively."
+    },
+    {
+      "id": "E05",
+      "terms": ["internal snap ring", "internal snap-ring"],
+      "maps_to": ["circlip", "internal"],
+      "catalogue_targets": ["CIRCLIP INTERNAL"],
+      "note": "An internal snap ring is an internal circlip. A generic snap ring is only related (see R02)."
+    },
+    {
+      "id": "E06",
+      "terms": ["flat washer"],
+      "maps_to": ["washer", "plain"],
+      "catalogue_targets": ["WASHER PLAIN SMALL"],
+      "note": "A flat washer is a plain washer."
+    },
+    {
+      "id": "E07",
+      "terms": ["tubeless tyre valve", "tubeless tire valve"],
+      "maps_to": ["valve", "tubeless", "tyre"],
+      "catalogue_targets": ["VALVE TUBELESS TYRE"],
+      "note": "Specific to tubeless tyres. A generic 'tyre valve' / 'tire valve' (R13) and a generic 'air valve' (R09) are only related."
+    }
+  ],
+  "related": [
+    {
+      "id": "R01",
+      "terms": ["rotor"],
+      "maps_to": ["disc"],
+      "catalogue_targets": ["DISC BRAKE DIA 240"],
+      "note": "'Rotor' alone can mean other rotating parts, so it is only a suggestion. 'Brake rotor' is equivalent (E03)."
+    },
+    {
+      "id": "R02",
+      "terms": ["snap ring", "snap-ring"],
+      "maps_to": ["circlip"],
+      "catalogue_targets": ["CIRCLIP INTERNAL"],
+      "note": "A generic snap ring may be external; the catalogue only lists an internal circlip."
+    },
+    {
+      "id": "R03",
+      "terms": ["retaining ring"],
+      "maps_to": ["circlip"],
+      "catalogue_targets": ["CIRCLIP INTERNAL"],
+      "note": "A generic retaining ring may be external; the catalogue only lists an internal circlip."
+    },
+    {
+      "id": "R04",
+      "terms": ["rim", "wheel rim"],
+      "maps_to": ["wheel"],
+      "catalogue_targets": ["WHEEL FRONT 1.85X17(JZ131064) MAT C BLK"],
+      "note": "A rim is part of a wheel. The catalogue lists a complete wheel, not a separate rim."
+    },
+    {
+      "id": "R05",
+      "terms": ["spindle", "front spindle"],
+      "maps_to": ["axle"],
+      "catalogue_targets": ["AXLE - FRONT"],
+      "note": "On a wheel hub a spindle and an axle can be the same part, but the names are not always interchangeable."
+    },
+    {
+      "id": "R06",
+      "terms": ["speed pickup"],
+      "maps_to": ["sensor", "speed"],
+      "catalogue_targets": ["SENSOR SPEED-ASSY"],
+      "note": "A speed pickup is a kind of sensor, but the catalogue does not say what type SENSOR SPEED-ASSY is."
+    },
+    {
+      "id": "R07",
+      "terms": ["lock nut"],
+      "maps_to": ["nut"],
+      "catalogue_targets": ["NUT U - M12"],
+      "note": "NUT U - M12 is a U-type nut, not necessarily a lock nut. The word 'lock' is not in the catalogue."
+    },
+    {
+      "id": "R08",
+      "terms": ["screw"],
+      "maps_to": ["bolt"],
+      "catalogue_targets": ["BOLT SOCKET STEP M10X1.5"],
+      "note": "Screws and bolts are similar fasteners but are not the same part."
+    },
+    {
+      "id": "R09",
+      "terms": ["air valve"],
+      "maps_to": ["valve", "tubeless", "tyre"],
+      "catalogue_targets": ["VALVE TUBELESS TYRE"],
+      "note": "May mean the tubeless tyre valve, but 'air valve' is also used for other parts."
+    },
+    {
+      "id": "R10",
+      "terms": ["grease seal"],
+      "maps_to": ["oil", "seal"],
+      "catalogue_targets": ["SEAL - OIL"],
+      "note": "Often used like an oil seal on wheels, but the catalogue only lists SEAL - OIL."
+    },
+    {
+      "id": "R11",
+      "terms": ["collar", "distance piece"],
+      "maps_to": ["spacer"],
+      "catalogue_targets": ["SPACER", "SPACER ASSEMBLY"],
+      "note": "Similar purpose to a spacer, not always the same part."
+    },
+    {
+      "id": "R12",
+      "terms": ["speedo"],
+      "maps_to": ["speedometer"],
+      "catalogue_targets": ["PLATE - DRIVE FOR SPEEDOMETER GEAR"],
+      "note": "Abbreviation of speedometer. Related-only: never mapped to SENSOR SPEED-ASSY and not made equivalent without manufacturer evidence."
+    },
+    {
+      "id": "R13",
+      "terms": ["tyre valve", "tire valve"],
+      "maps_to": ["valve", "tyre"],
+      "catalogue_targets": ["VALVE TUBELESS TYRE"],
+      "note": "Owner decision: a generic tyre valve must not automatically produce a confident match to the tubeless-specific component, even though the description contains the words TYRE and VALVE. Only 'tubeless tyre valve' is equivalent (E07)."
+    }
+  ],
+  "modifier_conflicts": {
+    "purpose": "A modifier in the question that contradicts the record's wording (description or assembly name) excludes that record. Example: 'rear axle' must not match AXLE - FRONT, and every record in 'Front Wheel Assembly - Disc Brake' conflicts with 'rear'.",
+    "groups": [
+      ["front", "rear", "back"],
+      ["internal", "external"],
+      ["left", "lh", "right", "rh"],
+      ["upper", "lower"],
+      ["inner", "outer"]
+    ]
+  },
+  "missing_qualifier_protection": {
+    "purpose": "If the question asks for a qualifier from one of the groups above (for example 'left') but the matched record states nothing in that group (AXLE - FRONT does not say left or right), the record must not be recommended as a match for that qualifier. The answer explains that the catalogue gives no information for that qualifier and does not present the part as confirmed. Applies to every group in modifier_conflicts.groups and is independent of the synonym entries."
+  },
+  "do_not_map": [
+    {"term": "abs sensor", "reason": "The catalogue does not say SENSOR SPEED-ASSY is an ABS sensor. Mapping it could mislead."},
+    {"term": "inner tube valve", "reason": "The catalogue valve is for a tubeless tyre. An inner-tube valve is a different part."},
+    {"term": "alloy wheel", "reason": "The catalogue does not say the wheel is alloy. 'alloy' stays an unmatched word and lowers confidence."},
+    {"term": "shaft / drive shaft", "reason": "Not an axle. Drive shafts and axles are different parts."},
+    {"term": "bush / bushing / sleeve", "reason": "Not clearly the same as a spacer."},
+    {"term": "rubber", "reason": "Too vague: could mean tyre, seal or other rubber parts."},
+    {"term": "odometer", "reason": "The catalogue does not establish that PLATE - DRIVE FOR SPEEDOMETER GEAR is an odometer component. Moved out of the related list for now."}
+  ]
+}

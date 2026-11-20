@@ -1,0 +1,1108 @@
+{
+  "version": 3,
+  "description": "Retrieval evaluation set for Stage 4.5. 'expected' lists acceptable part numbers (any hit counts; ambiguous queries list every valid candidate). evidence: exact | equivalent | related = how directly the query wording relates to the catalogue; 'related' items should at most produce a labelled suggestion, never a confident answer. Splits were fixed before tuning: tune on 'dev' only, report 'heldout' untouched. Version 2 (made before any Stage 4.5 retrieval change): evidence 'typo' marks misspelled words. Agreed policy: a typo-corrected match is a labelled suggestion, not a confident answer. Queries and splits are unchanged. Version 3 (made before the synonym dictionary was enabled and before any held-out run of it): four labels follow the owner's final synonym classification - 'tire valve', 'snap ring', 'retaining ring' and 'speedo drive plate' are related-only, so the ideal behaviour is a labelled suggestion. Queries, expected parts and splits are unchanged.",
+  "queries": [
+    {
+      "id": "P-PAR-01",
+      "type": "positive",
+      "category": "part_number",
+      "query": "dj151041",
+      "expected": [
+        "DJ151041"
+      ],
+      "evidence": "exact",
+      "split": "dev"
+    },
+    {
+      "id": "P-PAR-02",
+      "type": "positive",
+      "category": "part_number",
+      "query": "DJ-151041",
+      "expected": [
+        "DJ151041"
+      ],
+      "evidence": "exact",
+      "split": "heldout"
+    },
+    {
+      "id": "P-PAR-03",
+      "type": "positive",
+      "category": "part_number",
+      "query": "tell me about lac00197",
+      "expected": [
+        "LAC00197"
+      ],
+      "evidence": "exact",
+      "split": "dev"
+    },
+    {
+      "id": "P-PAR-04",
+      "type": "positive",
+      "category": "part_number",
+      "query": "Part DH201079",
+      "expected": [
+        "Dh201079"
+      ],
+      "evidence": "exact",
+      "split": "heldout"
+    },
+    {
+      "id": "P-PAR-05",
+      "type": "positive",
+      "category": "part_number",
+      "query": "kpbb6301",
+      "expected": [
+        "KPBB6301"
+      ],
+      "evidence": "exact",
+      "split": "dev"
+    },
+    {
+      "id": "P-PAR-06",
+      "type": "positive",
+      "category": "part_number",
+      "query": "what is 56dh2z9l?",
+      "expected": [
+        "56DH2Z9L"
+      ],
+      "evidence": "exact",
+      "split": "heldout"
+    },
+    {
+      "id": "P-PAR-07",
+      "type": "positive",
+      "category": "part_number",
+      "query": "jf 131010",
+      "expected": [
+        "JF131010"
+      ],
+      "evidence": "exact",
+      "split": "dev"
+    },
+    {
+      "id": "P-PAR-08",
+      "type": "positive",
+      "category": "part_number",
+      "query": "kebb3515",
+      "expected": [
+        "KEBB3515"
+      ],
+      "evidence": "exact",
+      "split": "heldout"
+    },
+    {
+      "id": "P-PAR-09",
+      "type": "positive",
+      "category": "part_number",
+      "query": "DS151058",
+      "expected": [
+        "DS151058"
+      ],
+      "evidence": "exact",
+      "split": "dev"
+    },
+    {
+      "id": "P-PAR-10",
+      "type": "positive",
+      "category": "part_number",
+      "query": "59150003",
+      "expected": [
+        "59150003"
+      ],
+      "evidence": "exact",
+      "split": "heldout"
+    },
+    {
+      "id": "P-PAR-11",
+      "type": "positive",
+      "category": "part_number",
+      "query": "de 151006",
+      "expected": [
+        "DE151006"
+      ],
+      "evidence": "exact",
+      "split": "dev"
+    },
+    {
+      "id": "P-PAR-12",
+      "type": "positive",
+      "category": "part_number",
+      "query": "dk-151026",
+      "expected": [
+        "DK151026"
+      ],
+      "evidence": "exact",
+      "split": "heldout"
+    },
+    {
+      "id": "P-PAR-13",
+      "type": "positive",
+      "category": "part_number",
+      "query": "30151033",
+      "expected": [
+        "30151033"
+      ],
+      "evidence": "exact",
+      "split": "dev"
+    },
+    {
+      "id": "P-PAR-14",
+      "type": "positive",
+      "category": "part_number",
+      "query": "jz131949",
+      "expected": [
+        "JZ131949"
+      ],
+      "evidence": "exact",
+      "split": "heldout"
+    },
+    {
+      "id": "P-DES-01",
+      "type": "positive",
+      "category": "description",
+      "query": "front axle",
+      "expected": [
+        "DJ151041"
+      ],
+      "evidence": "exact",
+      "split": "dev"
+    },
+    {
+      "id": "P-DES-02",
+      "type": "positive",
+      "category": "description",
+      "query": "AXLE - FRONT",
+      "expected": [
+        "DJ151041"
+      ],
+      "evidence": "exact",
+      "split": "heldout"
+    },
+    {
+      "id": "P-DES-03",
+      "type": "positive",
+      "category": "description",
+      "query": "front wheel",
+      "expected": [
+        "56DH2Z9L"
+      ],
+      "evidence": "exact",
+      "split": "dev"
+    },
+    {
+      "id": "P-DES-04",
+      "type": "positive",
+      "category": "description",
+      "query": "speed sensor",
+      "expected": [
+        "Dh201079"
+      ],
+      "evidence": "exact",
+      "split": "heldout"
+    },
+    {
+      "id": "P-DES-05",
+      "type": "positive",
+      "category": "description",
+      "query": "wheel bearing",
+      "expected": [
+        "KPBB6301"
+      ],
+      "evidence": "exact",
+      "split": "dev"
+    },
+    {
+      "id": "P-DES-06",
+      "type": "positive",
+      "category": "description",
+      "query": "ball bearing",
+      "expected": [
+        "KPBB6301"
+      ],
+      "evidence": "exact",
+      "split": "heldout"
+    },
+    {
+      "id": "P-DES-07",
+      "type": "positive",
+      "category": "description",
+      "query": "tubeless valve",
+      "expected": [
+        "DK151026"
+      ],
+      "evidence": "exact",
+      "split": "dev"
+    },
+    {
+      "id": "P-DES-08",
+      "type": "positive",
+      "category": "description",
+      "query": "disc brake",
+      "expected": [
+        "JZ131949"
+      ],
+      "evidence": "exact",
+      "split": "heldout"
+    },
+    {
+      "id": "P-DES-09",
+      "type": "positive",
+      "category": "description",
+      "query": "circlip",
+      "expected": [
+        "KEBB3515"
+      ],
+      "evidence": "exact",
+      "split": "dev"
+    },
+    {
+      "id": "P-DES-10",
+      "type": "positive",
+      "category": "description",
+      "query": "internal circlip",
+      "expected": [
+        "KEBB3515"
+      ],
+      "evidence": "exact",
+      "split": "heldout"
+    },
+    {
+      "id": "P-DES-11",
+      "type": "positive",
+      "category": "description",
+      "query": "plain washer",
+      "expected": [
+        "KDAA1222"
+      ],
+      "evidence": "exact",
+      "split": "dev"
+    },
+    {
+      "id": "P-DES-12",
+      "type": "positive",
+      "category": "description",
+      "query": "washer",
+      "expected": [
+        "KDAA1222"
+      ],
+      "evidence": "exact",
+      "split": "heldout"
+    },
+    {
+      "id": "P-DES-13",
+      "type": "positive",
+      "category": "description",
+      "query": "nut",
+      "expected": [
+        "59150003"
+      ],
+      "evidence": "exact",
+      "split": "dev"
+    },
+    {
+      "id": "P-DES-14",
+      "type": "positive",
+      "category": "description",
+      "query": "bolt",
+      "expected": [
+        "LAC00197"
+      ],
+      "evidence": "exact",
+      "split": "heldout"
+    },
+    {
+      "id": "P-DES-15",
+      "type": "positive",
+      "category": "description",
+      "query": "socket bolt",
+      "expected": [
+        "LAC00197"
+      ],
+      "evidence": "exact",
+      "split": "dev"
+    },
+    {
+      "id": "P-DES-16",
+      "type": "positive",
+      "category": "description",
+      "query": "speedometer gear plate",
+      "expected": [
+        "DE151012"
+      ],
+      "evidence": "exact",
+      "split": "heldout"
+    },
+    {
+      "id": "P-DES-17",
+      "type": "positive",
+      "category": "description",
+      "query": "drive plate",
+      "expected": [
+        "DE151012"
+      ],
+      "evidence": "exact",
+      "split": "dev"
+    },
+    {
+      "id": "P-DES-18",
+      "type": "positive",
+      "category": "description",
+      "query": "spacer assembly",
+      "expected": [
+        "DE151006"
+      ],
+      "evidence": "exact",
+      "split": "heldout"
+    },
+    {
+      "id": "P-DES-19",
+      "type": "positive",
+      "category": "description",
+      "query": "tyre 80/100-17",
+      "expected": [
+        "JF131010"
+      ],
+      "evidence": "exact",
+      "split": "dev"
+    },
+    {
+      "id": "P-DES-20",
+      "type": "positive",
+      "category": "description",
+      "query": "m12 nut",
+      "expected": [
+        "59150003"
+      ],
+      "evidence": "exact",
+      "split": "heldout"
+    },
+    {
+      "id": "P-DES-21",
+      "type": "positive",
+      "category": "description",
+      "query": "disc brake dia 240",
+      "expected": [
+        "JZ131949"
+      ],
+      "evidence": "exact",
+      "split": "dev"
+    },
+    {
+      "id": "P-SYN-01",
+      "type": "positive",
+      "category": "synonym",
+      "query": "wheel rim",
+      "expected": [
+        "56DH2Z9L"
+      ],
+      "evidence": "related",
+      "split": "dev"
+    },
+    {
+      "id": "P-SYN-02",
+      "type": "positive",
+      "category": "synonym",
+      "query": "brake rotor",
+      "expected": [
+        "JZ131949"
+      ],
+      "evidence": "equivalent",
+      "split": "heldout"
+    },
+    {
+      "id": "P-SYN-03",
+      "type": "positive",
+      "category": "synonym",
+      "query": "brake disk",
+      "expected": [
+        "JZ131949"
+      ],
+      "evidence": "equivalent",
+      "split": "dev"
+    },
+    {
+      "id": "P-SYN-04",
+      "type": "positive",
+      "category": "synonym",
+      "query": "front spindle",
+      "expected": [
+        "DJ151041"
+      ],
+      "evidence": "related",
+      "split": "heldout"
+    },
+    {
+      "id": "P-SYN-05",
+      "type": "positive",
+      "category": "synonym",
+      "query": "axle shaft",
+      "expected": [
+        "DJ151041"
+      ],
+      "evidence": "exact",
+      "split": "dev"
+    },
+    {
+      "id": "P-SYN-06",
+      "type": "positive",
+      "category": "synonym",
+      "query": "speed pickup",
+      "expected": [
+        "Dh201079"
+      ],
+      "evidence": "related",
+      "split": "heldout"
+    },
+    {
+      "id": "P-SYN-07",
+      "type": "positive",
+      "category": "synonym",
+      "query": "wheel speed sensor",
+      "expected": [
+        "Dh201079"
+      ],
+      "evidence": "exact",
+      "split": "dev"
+    },
+    {
+      "id": "P-SYN-08",
+      "type": "positive",
+      "category": "synonym",
+      "query": "snap ring",
+      "expected": [
+        "KEBB3515"
+      ],
+      "evidence": "related",
+      "split": "heldout"
+    },
+    {
+      "id": "P-SYN-09",
+      "type": "positive",
+      "category": "synonym",
+      "query": "retaining ring",
+      "expected": [
+        "KEBB3515"
+      ],
+      "evidence": "related",
+      "split": "dev"
+    },
+    {
+      "id": "P-SYN-10",
+      "type": "positive",
+      "category": "synonym",
+      "query": "speedo drive plate",
+      "expected": [
+        "DE151012"
+      ],
+      "evidence": "related",
+      "split": "heldout"
+    },
+    {
+      "id": "P-SYN-11",
+      "type": "positive",
+      "category": "synonym",
+      "query": "odometer drive plate",
+      "expected": [
+        "DE151012"
+      ],
+      "evidence": "related",
+      "split": "dev"
+    },
+    {
+      "id": "P-SYN-12",
+      "type": "positive",
+      "category": "synonym",
+      "query": "hub bearing",
+      "expected": [
+        "KPBB6301"
+      ],
+      "evidence": "exact",
+      "split": "heldout"
+    },
+    {
+      "id": "P-SYN-13",
+      "type": "positive",
+      "category": "synonym",
+      "query": "lock nut",
+      "expected": [
+        "59150003"
+      ],
+      "evidence": "related",
+      "split": "dev"
+    },
+    {
+      "id": "P-SYN-14",
+      "type": "positive",
+      "category": "synonym",
+      "query": "flat washer",
+      "expected": [
+        "KDAA1222"
+      ],
+      "evidence": "equivalent",
+      "split": "heldout"
+    },
+    {
+      "id": "P-SYN-15",
+      "type": "positive",
+      "category": "synonym",
+      "query": "air valve",
+      "expected": [
+        "DK151026"
+      ],
+      "evidence": "related",
+      "split": "dev"
+    },
+    {
+      "id": "P-SYN-16",
+      "type": "positive",
+      "category": "synonym",
+      "query": "tire valve",
+      "expected": [
+        "DK151026"
+      ],
+      "evidence": "related",
+      "split": "heldout"
+    },
+    {
+      "id": "P-SYN-17",
+      "type": "positive",
+      "category": "synonym",
+      "query": "front tire size 80/100-17",
+      "expected": [
+        "JF131010"
+      ],
+      "evidence": "equivalent",
+      "split": "dev"
+    },
+    {
+      "id": "P-SYN-18",
+      "type": "positive",
+      "category": "synonym",
+      "query": "screw for the brake disc",
+      "expected": [
+        "LAC00197"
+      ],
+      "evidence": "related",
+      "split": "heldout"
+    },
+    {
+      "id": "P-SYN-19",
+      "type": "positive",
+      "category": "synonym",
+      "query": "grease seal",
+      "expected": [
+        "DE151008",
+        "30151033"
+      ],
+      "evidence": "related",
+      "split": "dev"
+    },
+    {
+      "id": "P-SYN-20",
+      "type": "positive",
+      "category": "synonym",
+      "query": "tubeless tire",
+      "expected": [
+        "DK151026"
+      ],
+      "evidence": "equivalent",
+      "split": "heldout"
+    },
+    {
+      "id": "P-TYP-01",
+      "type": "positive",
+      "category": "typo",
+      "query": "bearng",
+      "expected": [
+        "KPBB6301"
+      ],
+      "evidence": "typo",
+      "split": "dev"
+    },
+    {
+      "id": "P-TYP-02",
+      "type": "positive",
+      "category": "typo",
+      "query": "front axel",
+      "expected": [
+        "DJ151041"
+      ],
+      "evidence": "typo",
+      "split": "heldout"
+    },
+    {
+      "id": "P-TYP-03",
+      "type": "positive",
+      "category": "typo",
+      "query": "speed sensr",
+      "expected": [
+        "Dh201079"
+      ],
+      "evidence": "typo",
+      "split": "dev"
+    },
+    {
+      "id": "P-TYP-04",
+      "type": "positive",
+      "category": "typo",
+      "query": "tubelss valve",
+      "expected": [
+        "DK151026"
+      ],
+      "evidence": "typo",
+      "split": "heldout"
+    },
+    {
+      "id": "P-TYP-05",
+      "type": "positive",
+      "category": "typo",
+      "query": "washr",
+      "expected": [
+        "KDAA1222"
+      ],
+      "evidence": "typo",
+      "split": "dev"
+    },
+    {
+      "id": "P-TYP-06",
+      "type": "positive",
+      "category": "typo",
+      "query": "cirlip",
+      "expected": [
+        "KEBB3515"
+      ],
+      "evidence": "typo",
+      "split": "heldout"
+    },
+    {
+      "id": "P-TYP-07",
+      "type": "positive",
+      "category": "typo",
+      "query": "speedometr gear plate",
+      "expected": [
+        "DE151012"
+      ],
+      "evidence": "typo",
+      "split": "dev"
+    },
+    {
+      "id": "P-TYP-08",
+      "type": "positive",
+      "category": "typo",
+      "query": "dics brake",
+      "expected": [
+        "JZ131949"
+      ],
+      "evidence": "typo",
+      "split": "heldout"
+    },
+    {
+      "id": "P-TYP-09",
+      "type": "positive",
+      "category": "typo",
+      "query": "spacr assembly",
+      "expected": [
+        "DE151006"
+      ],
+      "evidence": "typo",
+      "split": "dev"
+    },
+    {
+      "id": "P-TYP-10",
+      "type": "positive",
+      "category": "typo",
+      "query": "sockt bolt",
+      "expected": [
+        "LAC00197"
+      ],
+      "evidence": "typo",
+      "split": "heldout"
+    },
+    {
+      "id": "P-TYP-11",
+      "type": "positive",
+      "category": "typo",
+      "query": "DJ15104",
+      "expected": [
+        "DJ151041"
+      ],
+      "evidence": "typo_part_number",
+      "split": "dev"
+    },
+    {
+      "id": "P-TYP-12",
+      "type": "positive",
+      "category": "typo",
+      "query": "LAC0197",
+      "expected": [
+        "LAC00197"
+      ],
+      "evidence": "typo_part_number",
+      "split": "heldout"
+    },
+    {
+      "id": "P-NAT-01",
+      "type": "positive",
+      "category": "natural",
+      "query": "Do you have a front axle for my Pulsar N-125?",
+      "expected": [
+        "DJ151041"
+      ],
+      "evidence": "exact",
+      "split": "dev"
+    },
+    {
+      "id": "P-NAT-02",
+      "type": "positive",
+      "category": "natural",
+      "query": "I need the part number of the speed sensor please",
+      "expected": [
+        "Dh201079"
+      ],
+      "evidence": "exact",
+      "split": "heldout"
+    },
+    {
+      "id": "P-NAT-03",
+      "type": "positive",
+      "category": "natural",
+      "query": "what is the part number of the front wheel?",
+      "expected": [
+        "56DH2Z9L"
+      ],
+      "evidence": "exact",
+      "split": "dev"
+    },
+    {
+      "id": "P-NAT-04",
+      "type": "positive",
+      "category": "natural",
+      "query": "How many bolts does the front wheel need?",
+      "expected": [
+        "LAC00197"
+      ],
+      "evidence": "exact",
+      "split": "heldout"
+    },
+    {
+      "id": "P-NAT-05",
+      "type": "positive",
+      "category": "natural",
+      "query": "Which page has the speedometer gear plate?",
+      "expected": [
+        "DE151012"
+      ],
+      "evidence": "exact",
+      "split": "dev"
+    },
+    {
+      "id": "P-NAT-06",
+      "type": "positive",
+      "category": "natural",
+      "query": "can you find the wheel bearing for me",
+      "expected": [
+        "KPBB6301"
+      ],
+      "evidence": "exact",
+      "split": "heldout"
+    },
+    {
+      "id": "P-NAT-07",
+      "type": "positive",
+      "category": "natural",
+      "query": "looking for the circlip",
+      "expected": [
+        "KEBB3515"
+      ],
+      "evidence": "exact",
+      "split": "dev"
+    },
+    {
+      "id": "P-NAT-08",
+      "type": "positive",
+      "category": "natural",
+      "query": "what is the quantity of the M12 nut?",
+      "expected": [
+        "59150003"
+      ],
+      "evidence": "exact",
+      "split": "heldout"
+    },
+    {
+      "id": "P-AMB-01",
+      "type": "positive",
+      "category": "ambiguous",
+      "query": "oil seal",
+      "expected": [
+        "DE151008",
+        "30151033"
+      ],
+      "evidence": "exact",
+      "split": "dev"
+    },
+    {
+      "id": "P-AMB-02",
+      "type": "positive",
+      "category": "ambiguous",
+      "query": "seal",
+      "expected": [
+        "DE151008",
+        "30151033"
+      ],
+      "evidence": "exact",
+      "split": "heldout"
+    },
+    {
+      "id": "P-AMB-03",
+      "type": "positive",
+      "category": "ambiguous",
+      "query": "spacer",
+      "expected": [
+        "DS151058",
+        "DE151006"
+      ],
+      "evidence": "exact",
+      "split": "dev"
+    },
+    {
+      "id": "P-AMB-04",
+      "type": "positive",
+      "category": "ambiguous",
+      "query": "tyre",
+      "expected": [
+        "JF131010",
+        "DK151026"
+      ],
+      "evidence": "exact",
+      "split": "heldout"
+    },
+    {
+      "id": "P-AMB-05",
+      "type": "positive",
+      "category": "ambiguous",
+      "query": "tire",
+      "expected": [
+        "JF131010",
+        "DK151026"
+      ],
+      "evidence": "equivalent",
+      "split": "dev"
+    },
+    {
+      "id": "P-AMB-06",
+      "type": "positive",
+      "category": "ambiguous",
+      "query": "speed",
+      "expected": [
+        "Dh201079",
+        "DE151012"
+      ],
+      "evidence": "exact",
+      "split": "heldout"
+    },
+    {
+      "id": "P-AMB-07",
+      "type": "positive",
+      "category": "ambiguous",
+      "query": "front",
+      "expected": [
+        "56DH2Z9L",
+        "DJ151041"
+      ],
+      "evidence": "exact",
+      "split": "dev"
+    },
+    {
+      "id": "P-AMB-08",
+      "type": "positive",
+      "category": "ambiguous",
+      "query": "oil",
+      "expected": [
+        "DE151008",
+        "30151033"
+      ],
+      "evidence": "exact",
+      "split": "heldout"
+    },
+    {
+      "id": "N-ABS-01",
+      "type": "negative",
+      "category": "absent_part",
+      "query": "engine piston",
+      "expected": [],
+      "evidence": "none",
+      "split": "dev"
+    },
+    {
+      "id": "N-ABS-02",
+      "type": "negative",
+      "category": "absent_part",
+      "query": "spark plug",
+      "expected": [],
+      "evidence": "none",
+      "split": "heldout"
+    },
+    {
+      "id": "N-ABS-03",
+      "type": "negative",
+      "category": "absent_part",
+      "query": "headlight bulb",
+      "expected": [],
+      "evidence": "none",
+      "split": "dev"
+    },
+    {
+      "id": "N-ABS-04",
+      "type": "negative",
+      "category": "absent_part",
+      "query": "clutch cable",
+      "expected": [],
+      "evidence": "none",
+      "split": "heldout"
+    },
+    {
+      "id": "N-ABS-05",
+      "type": "negative",
+      "category": "absent_part",
+      "query": "battery",
+      "expected": [],
+      "evidence": "none",
+      "split": "dev"
+    },
+    {
+      "id": "N-ABS-06",
+      "type": "negative",
+      "category": "absent_part",
+      "query": "chain sprocket",
+      "expected": [],
+      "evidence": "none",
+      "split": "heldout"
+    },
+    {
+      "id": "N-ABS-07",
+      "type": "negative",
+      "category": "absent_part",
+      "query": "fuel tank",
+      "expected": [],
+      "evidence": "none",
+      "split": "dev"
+    },
+    {
+      "id": "N-ABS-08",
+      "type": "negative",
+      "category": "absent_part",
+      "query": "brake pads",
+      "expected": [],
+      "evidence": "none",
+      "split": "heldout"
+    },
+    {
+      "id": "N-ABS-09",
+      "type": "negative",
+      "category": "absent_part",
+      "query": "gearbox",
+      "expected": [],
+      "evidence": "none",
+      "split": "dev"
+    },
+    {
+      "id": "N-ABS-10",
+      "type": "negative",
+      "category": "absent_part",
+      "query": "side mirror",
+      "expected": [],
+      "evidence": "none",
+      "split": "heldout"
+    },
+    {
+      "id": "N-MOD-01",
+      "type": "negative",
+      "category": "modifier_conflict",
+      "query": "rear axle",
+      "expected": [],
+      "evidence": "none",
+      "split": "dev"
+    },
+    {
+      "id": "N-MOD-02",
+      "type": "negative",
+      "category": "modifier_conflict",
+      "query": "rear wheel bearing",
+      "expected": [],
+      "evidence": "none",
+      "split": "heldout"
+    },
+    {
+      "id": "N-MOD-03",
+      "type": "negative",
+      "category": "modifier_conflict",
+      "query": "rear tyre",
+      "expected": [],
+      "evidence": "none",
+      "split": "dev"
+    },
+    {
+      "id": "N-MOD-04",
+      "type": "negative",
+      "category": "modifier_conflict",
+      "query": "rear disc brake",
+      "expected": [],
+      "evidence": "none",
+      "split": "heldout"
+    },
+    {
+      "id": "N-OTH-01",
+      "type": "negative",
+      "category": "other_model",
+      "query": "front axle for Pulsar 150",
+      "expected": [],
+      "evidence": "none",
+      "split": "dev"
+    },
+    {
+      "id": "N-OTH-02",
+      "type": "negative",
+      "category": "other_model",
+      "query": "bearing for Apache RTR",
+      "expected": [],
+      "evidence": "none",
+      "split": "heldout"
+    },
+    {
+      "id": "N-OTH-03",
+      "type": "negative",
+      "category": "other_model",
+      "query": "Will the front wheel fit a Honda Shine?",
+      "expected": [],
+      "evidence": "none",
+      "split": "dev"
+    },
+    {
+      "id": "N-UNR-01",
+      "type": "negative",
+      "category": "unrelated",
+      "query": "what is the capital of France?",
+      "expected": [],
+      "evidence": "none",
+      "split": "dev"
+    },
+    {
+      "id": "N-UNR-02",
+      "type": "negative",
+      "category": "unrelated",
+      "query": "tell me a joke",
+      "expected": [],
+      "evidence": "none",
+      "split": "heldout"
+    },
+    {
+      "id": "N-UNR-03",
+      "type": "negative",
+      "category": "unrelated",
+      "query": "how is the weather today?",
+      "expected": [],
+      "evidence": "none",
+      "split": "dev"
+    }
+  ]
+}

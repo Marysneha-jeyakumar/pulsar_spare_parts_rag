@@ -1,0 +1,20 @@
+{
+ "summary": {
+  "rows_extracted": 738,
+  "verified_existing": 16,
+  "accepted_for_import": 715,
+  "quarantined": 7,
+  "quarantine_reasons": {
+   "same_part_number_different_description": 7
+  },
+  "verified_conflicts": 0,
+  "warnings": 4
+ },
+ "warnings": [
+  "assembly 14: serial numbers shared by variant rows: [5, 6, 7, 8, 9, 10]",
+  "assembly 35: serial numbers shared by variant rows: [14]",
+  "assembly 39: serial numbers missing from the table: [13]",
+  "assembly 48: serial numbers shared by variant rows: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]..."
+ ],
+ "verified_conflicts": []
+}
